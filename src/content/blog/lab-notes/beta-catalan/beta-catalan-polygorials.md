@@ -3,9 +3,9 @@ title: "A Catalan Beta Function from Figurate Numbers?"
 description: "I wanted to construct a Beta-like function from figurate numbers that generate the Catalan numbers through a quotient of finite products."
 heroImage: "./notebook-beta-catalan.webp"
 pubDate: "November 10 2026"
-updatedDate: "November 24 2026"
+updatedDate: "November 28 2026"
 badge: "lab notes"
-tags: ["catalan numbers", "figurate numbers", "gamma function", "beta function", "polygorials", "python"]
+tags: ["catalan numbers", "figurate numbers", "gamma function", "beta function", "polygorials", "phase portraits"]
 ---
 
 It's been a while since I last published anything here in English, but I've been writing in Spanish about [Diophantine equations and elliptic curves](https://edelveart.github.io/es/blog/divagaciones-diofanticas-entre-numeros-figurados-y-curvas-elipticas/) $E/\mathbb{Q}$ attached to figurate numbers, with everything that comes along, Mordell-Weil groups included.
