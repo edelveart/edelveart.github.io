@@ -1,6 +1,6 @@
 ---
 title: "Grupos abstractos de residuos k-hipercúbicos"
-description: "Repaso bajo mi punto de vista de números figurados hipercúbicos, la teoría de grupos y los residuos a un exponente k mayor o igual a dos módulo un primo p. Tablas para el que quiera comparar, corolarios para saber cuándo aplicar y, por cierto, función totiente de Euler."
+description: "Repaso, bajo mi punto de vista, sobre los números figurados hipercúbicos, la teoría de grupos y los residuos de potencias de exponente k módulo un primo. Tablas para el que quiera comparar, corolarios para saber cuándo aplicar y, por cierto, la función totiente de Euler."
 pubDate: "November 27 2026"
 heroImage: "./residues-k-hypercubes.svg"
 # updatedDate: "December 1 2026"
