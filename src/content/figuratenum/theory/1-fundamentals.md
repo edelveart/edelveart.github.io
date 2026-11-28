@@ -77,15 +77,18 @@ Both leave characteristic signatures in the coloring.
 
 ## Modular structure
 
-Instead of the values $\mathfrak{f}(n)$ themselves, which are integers for every $n \in \mathbb{Z}$, consider their residues modulo a fixed $m \in \mathbb{Z}$,
+Instead of the values $\mathfrak{f}(n)$ themselves, consider their residues modulo a fixed $m \ge 2$,
 
 $$
-\mathfrak{f}(n) \equiv r_n \pmod m,
+    \mathfrak{f}(n) \equiv r_n \pmod m,
 $$
 
-with $r_n \in \{0, 1, \ldots, m-1\}.$ Place $m$ points evenly on a circle, indexed $0$ through $m-1$. Each term $\mathfrak{f}(n)$ maps to position $r_n$, and consecutive terms are joined by an edge $r_n \to r_{n+1}$.
-The resulting orbit (the modular pattern) is what **DiscreteViz** draws, inspired by [Pérez Buendía (2025)](https://yoyontzin.substack.com/p/espirografos-orbitas-y-relojes).
+with $r_n \in \{0, 1, \ldots, m-1\}$.
 
-Since $\mathfrak{f}$ is a polynomial with rational coefficients in $n$, the residue sequence $(r_n)$ is periodic for any fixed modulus $m$. Consequently, the orbit closes into a finite cycle in $\mathbb{Z}/m\mathbb{Z}$.
+Place $m$ points evenly on a circle, indexed $0$ through $m-1$. Each input $n$ is mapped to the position $r_n$, corresponding to the residue of $\mathfrak{f}(n)$ modulo $m$. A **chord is then drawn** from $n \bmod m$ to $r_n$.
 
-Symmetry in the resulting pattern depends on the pair $(\mathfrak{f}, m)$ rather than on the sequence alone.
+The resulting **directed graph on $m$ vertices** is what **DiscreteViz** draws, extending the circular modular multiplication constructions explored by [Pérez Buendía (2025)](https://yoyontzin.substack.com/p/espirografos-orbitas-y-relojes).
+
+Since $\mathfrak{f}$ is a polynomial with rational coefficients that takes integer values for every $n \in \mathbb{Z}$, the residue sequence $(r_n)$ is periodic for any fixed modulus $m$. Symmetry in the resulting pattern depends on the pair $(\mathfrak{f}, m)$ rather than on the sequence alone.
+
+> The induced mapping on $\mathbb{Z}/m\mathbb{Z}$ is not necessarily well-defined.
