@@ -6,7 +6,7 @@ updatedDate: August 8 2026
 heroImage: "./v3-figuratenum.svg"
 badge: "field notes"
 tags:
-  ["figurate numbers", "visualization", "complex analysis", "phase portraits", "generating functions", "domain coloring", "complex plane", "python"]
+  ["figurate numbers", "visualization", "complex analysis", "phase portraits", "figuratenum", "python"]
 ---
 
 After almost two years and nearly reaching 20 thousand downloads, between readings, late nights, music, and new questions, I begin with this mathematical and poetic quote that inspired me to develop version 3 of [FigurateNum](https://pypi.org/project/figuratenum/), now on `PyPI`:

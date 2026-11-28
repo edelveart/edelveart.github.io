@@ -4,7 +4,7 @@ description: "How I developed two of my most downloaded libraries that fuse math
 pubDate: "September 13 2025"
 heroImage: "./post-1-centered-hexagonal-pyramidal.svg"
 badge: "field notes"
-tags: ["python", "ruby", "figurate numbers", "sonic pi", "live coding", "integer sequences"]
+tags: ["python", "ruby", "figurate numbers", "figuratenum", "sonic pi", "live coding", "integer sequences"]
 ---
 
 ## The Spark
