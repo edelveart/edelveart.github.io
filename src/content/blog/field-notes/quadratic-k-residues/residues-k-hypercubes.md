@@ -3,7 +3,7 @@ title: "Grupos abstractos de residuos k-hipercúbicos"
 description: "Repaso, bajo mi punto de vista, sobre los números figurados hipercúbicos, la teoría de grupos y los residuos de potencias de exponente k módulo un primo. Tablas para el que quiera comparar, corolarios para saber cuándo aplicar y, por cierto, la función totiente de Euler."
 pubDate: "November 27 2026"
 heroImage: "./residues-k-hypercubes.svg"
-# updatedDate: "December 1 2026"
+updatedDate: "December 28 2026"
 badge: "field notes"
 lang: "es"
 tags: ["figurate numbers", "number theory", "figuratenum", "algebraic number theory"]
@@ -82,7 +82,7 @@ Por curioso que parezca en este sempiterno estío 2026, la dimensión $k=2$ de l
 Según el conjunto que quiero estudiar, empiezo por los números cuadrados y el exponente $k=2$, se verá medio repetido, pero así es la notación.
 
 $$
-C^2(n) \equiv a \pmod p
+C^2(n) \equiv r \pmod p
 $$
 
 > Ahora tengo la pregunta de cajón, ¿cuál es el primo $p$ para el que debo plantear el primer ejemplo?
