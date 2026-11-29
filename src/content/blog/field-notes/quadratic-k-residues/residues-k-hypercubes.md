@@ -391,9 +391,9 @@ d.visualize_multidim(
 )
 ```
 
-En la [documentación oficial de FigurateNum](https://edelveart.github.io/figuratenum/fundamentals/) escribo $\mathfrak{f}(n) \equiv r_n \pmod m$ y el respectivo algoritmo de trazado en el caso general. Aquí tenemos
+En la [documentación oficial de FigurateNum](https://edelveart.github.io/figuratenum/fundamentals/) escribo $\mathfrak{f}(n) + o \equiv r_n \pmod m$ y el respectivo algoritmo de trazado en el caso general. Aquí tenemos
 $$
-C^{21}(n) \equiv r_n \pmod {710}.
+C^{21}(n) - 1 \equiv r_n \pmod {710}.
 $$
 Sí, es cierto que $710$ es compuesto, pero puedes probar por tu cuenta con números primos y compartirme qué figuritas para tu álbum encuentras.
 
