@@ -6,7 +6,7 @@ badge: "sketch notes"
 lang: "es"
 heroImage: "./complex-circuitry-1.svg"
 updatedDate: "August 25 2026"
-tags: ["complex variable", "tanh", "complex plane", "complex analysis"]
+tags: ["tanh", "complex analysis"]
 ---
 
 Es un título de electricista, pero planeo escribir unas cuantas cuestiones sobre cómo atisbo la variable compleja $\mathbb{C}$, cálculo en el sentido más elemental.

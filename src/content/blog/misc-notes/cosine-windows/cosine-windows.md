@@ -6,7 +6,7 @@ pubDate: "August 1 2026"
 badge: "misc notes"
 updatedDate: "August 3 2026"
 lang: "es"
-tags: ["Sonic Visualiser", "FFT", "window functions", "DSP", "spectral analysis", "Fourier analysis"]
+tags: ["Sonic Visualiser", "FFT", "window functions", "DSP", "spectral analysis"]
 ---
 
 Recuerdo que una vez preguntaron (realmente lo imaginé) qué era eso de las ventanas que aparecen en [Sonic Visualiser](https://www.sonicvisualiser.org/) durante el análisis del espectro.

@@ -6,7 +6,7 @@ badge: "sketch notes"
 lang: "es"
 updatedDate: "November 28 2026"
 heroImage: "./complex-circuitry-3-product-tanhz-sigmoidz.png"
-tags: ["phase portraits", "tanh", "sigmoid function", "complex analysis"]
+tags: ["phase portraits", "tanh", "sigmoid", "complex analysis"]
 ---
 
 Anteriormente, propuse, de manera muy natural, iterar el operador $\Theta$ cuando $n \rightarrow \infty$, a partir de la sigmoide $\sigma$ compleja presentada en la [nota II](https://edelveart.github.io/blog/circuiteria-de-variable-compleja-ii/) de esta serie.

@@ -5,7 +5,7 @@ pubDate: "August 26 2026"
 badge: "sketch notes"
 lang: "es"
 heroImage: "./complex-circuitry-2.svg"
-tags: ["complex variable", "tanh",  "sigmoid function", "complex analysis", "operator"]
+tags: ["tanh", "sigmoid", "complex analysis", "operator"]
 ---
 
 La [nota anterior](https://edelveart.github.io/blog/circuiteria-de-variable-compleja-i/) trató sobre la posible existencia de un operador $\Theta$, que inicialmente pensé como un **parámetro u objeto** que, en el mejor sentido de la iteración, permaneciera.
