@@ -64,7 +64,7 @@ const params = Astro.params;
     {page.data.length === 0 ? (
       <div class={`bg-base-200 ${BORDER_INFO} w-full p-4 min-w-full`}>
         <p class="font-bold">Sorry!</p>
-        <p>There are no blog posts to show at the moment. Check back later!</p>
+        <p>¡No hay artículos disponibles en este momento. ¡Vuelve más tarde!</p>
       </div>
     ) : (
       <div class="mt-10">
@@ -100,8 +100,8 @@ const params = Astro.params;
           </span>
 
           <div>
-            <div class={NAV_LINKS_PAGES.prevNext}>NEWER</div>
-            <div class={NAV_LINKS_PAGES.pageTitle}>Recent notes</div>
+            <div class={NAV_LINKS_PAGES.prevNext}>NUEVAS</div>
+            <div class={NAV_LINKS_PAGES.pageTitle}>Notas recientes</div>
           </div>
         </a>
       ) : (
@@ -114,8 +114,8 @@ const params = Astro.params;
           href={page.url.next}
         >
           <div class="text-right">
-            <div class={NAV_LINKS_PAGES.prevNext}>OLDER</div>
-            <div class={NAV_LINKS_PAGES.pageTitle}>Earlier notes</div>
+            <div class={NAV_LINKS_PAGES.prevNext}>ANTERIORES</div>
+            <div class={NAV_LINKS_PAGES.pageTitle}>Notas previas</div>
           </div>
 
           <span class={NAV_LINKS_PAGES.arrowSpan}>
