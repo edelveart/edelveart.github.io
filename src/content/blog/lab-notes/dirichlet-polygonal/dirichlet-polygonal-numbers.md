@@ -244,7 +244,7 @@ $$
 
 To begin with, it converges absolutely for $\Re(s) > 3$. Likewise, by the same properties of zeta, it is meromorphic on $\mathbb{C}$ with simple poles at $s=2$ and $s=3$ (for $m \neq 4$).
 
-To compute the triangular numbers S_3(n) with `figuratenum`, it's enough to do
+To compute the triangular numbers $S_3(n)$ with `figuratenum`, it's enough to do
 
 ```py
 from figuratenum import FigurateNum
