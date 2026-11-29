@@ -99,4 +99,4 @@ $$
 \left(\sum_{j=0}^{k} a_j n^j\right)_{n \in \mathbb{Z}},
 $$
 
-induced by a polynomial $\mathfrak{f}$ with rational coefficients, such that $\mathfrak{f}(\mathbb{Z}) \subseteq \mathbb{Z}$ and has a geometric interpretation (polygonal, polyhedral, etc.) when restricted to the natural numbers.
+induced by a polynomial $\mathfrak{f}$ with rational coefficients ($a_j \in \mathbb{Q}$), such that $\mathfrak{f}(\mathbb{Z}) \subseteq \mathbb{Z}$ and has a geometric interpretation (polygonal, polyhedral, etc.) when restricted to the natural numbers.
