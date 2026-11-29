@@ -6,7 +6,7 @@ heroImage: "./ell-tetrahedral-notebook.webp"
 badge: "lab notes"
 lang: "es"
 updatedDate: "October 26 2026"
-tags: [ "elliptic curves", "figurate numbers", "tetrahedral", "diophantine equation", "sólidos platónicos", "platonic solids", "tetrahedron"]
+tags: [ "elliptic curves", "figurate numbers", "diophantine equation", "platonic solids", "tetrahedron"]
 ---
 
 En la nota anterior encontramos un paiche del Amazonas dando un brinco diez metros hacia arriba; una curva elíptica nos dio un giro espontáneo para estudiar cuándo un número octaédrico $O(w)$ es también un cuadrado $S_4(v)$.

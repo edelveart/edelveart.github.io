@@ -6,7 +6,7 @@ pubDate: "October 23 2026"
 badge: "lab notes"
 lang: "es"
 updatedDate: "October 25 2026"
-tags: [ "elliptic curves", "figurate numbers", "octahedral", "diophantine equation", "octaedro", "sólidos platónicos", "platonic solids", "octahedron"]
+tags: [ "elliptic curves", "figurate numbers",  "diophantine equation", "platonic solids", "octahedron"]
 ---
 
 Llevo poco más de dos años escribiendo y pensando en más estampillas imaginarias, como de países visitados, para pegarlos en el libro de Elena Deza y Michel Deza (2012) sobre [números figurados](https://www.worldscientific.com/worldscibooks/10.1142/8188).

@@ -6,7 +6,7 @@ heroImage: "./ell-centered-notebook.webp"
 badge: "lab notes"
 lang: "es"
 updatedDate: "November 05 2026"
-tags: [ "elliptic curves", "figurate numbers", "diophantine equation", "centered platonic solids", "centered cube", "centered dodecahedron", "centered icosahedron",  "centered octahedron", "centered tetrahedron", "dodecaedro centrado", "icosaedro centrado", "cubo centrado", "octaedro centrado", "tetraedro centrado"]
+tags: [ "elliptic curves", "figurate numbers", "diophantine equation", "centered platonic solids", "centered cube", "centered dodecahedron", "centered icosahedron",  "centered octahedron", "centered tetrahedron"]
 ---
 
 Los números **figurados espaciales centrados** contienen un punto en el núcleo de su constitución geométrica y le crecen hacia afuera capas poliédricas, poetizando un poco la expresión del libro de Elena Deza y Michel Deza [*Figurate Numbers* (2012)](https://www.worldscientific.com/worldscibooks/10.1142/8188), en la **página 120**.

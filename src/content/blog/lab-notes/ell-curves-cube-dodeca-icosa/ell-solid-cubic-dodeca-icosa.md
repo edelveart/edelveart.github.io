@@ -6,7 +6,7 @@ heroImage: "./ell-solid-notebook.webp"
 badge: "lab notes"
 lang: "es"
 updatedDate: "October 28 2026"
-tags: [ "elliptic curves", "figurate numbers", "cubic", "dodecahedral", "icosahedral", "diophantine equation", "sólidos platónicos", "platonic solids", "cube", "dodecahedron", "icosahedron", "dodecaedro", "icosaedro", "cubo"]
+tags: [ "elliptic curves", "figurate numbers", "diophantine equation",  "platonic solids", "cube", "dodecahedron", "icosahedron"]
 ---
 
 Hasta esta **IV nota** de la serie diofántica, hice dos modificaciones a mi primer planteamiento general sobre matrices y luego sobre los coeficientes de los morfismos de cambio de coordenadas.

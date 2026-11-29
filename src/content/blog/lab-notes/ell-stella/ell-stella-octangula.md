@@ -6,7 +6,7 @@ heroImage: "./ell-stella-octangula-notebook.webp"
 badge: "lab notes"
 lang: "es"
 updatedDate: "October 26 2026"
-tags: [ "elliptic curves", "figurate numbers", "stella octangula", "diophantine equation", "octaedro estrellado", "platonic solids", "kepler"]
+tags: [ "elliptic curves", "figurate numbers", "stella octangula", "diophantine equation", "platonic solids"]
 ---
 
 Otro nombre para el número figurado que tomaremos hoy es octaedro estrellado y que aparece también como figurado espacial en el libro de Elena Deza y Michel Deza [*Figurate Numbers* (2012)](https://www.worldscientific.com/worldscibooks/10.1142/8188). Y el resultado al que llegaré también ya se encuentra allí mencionado, específicamente en la página 120.
