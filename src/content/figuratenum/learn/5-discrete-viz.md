@@ -53,7 +53,7 @@ d.visualize_multidim(
 
 ## Interpretation
 
-Symmetry in the orbit depends on the modulus $n$, not on the dimension of the family: a 2D sequence can produce an irregular pattern under one $n$ and a spirograph-like pattern under another, and the same holds for $k$-dimensional sequences.
+Symmetry in the orbit depends on the modulus $m$, not on the dimension of the family. For example, a 2D sequence can produce an irregular pattern under one $m$ and a spirograph-like pattern under another, and the same holds for $k$-dimensional sequences.
 
 Trying different values of `n_terms` and `h_modulo` on the same sequence is the way to find where the structure shows up.
 
