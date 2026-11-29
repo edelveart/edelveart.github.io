@@ -3,7 +3,7 @@ title: "Grupos abstractos de residuos k-hipercúbicos"
 description: "Repaso, bajo mi punto de vista, sobre los números figurados hipercúbicos, la teoría de grupos y los residuos de potencias de exponente k módulo un primo. Tablas para el que quiera comparar, corolarios para saber cuándo aplicar y, por cierto, la función totiente de Euler."
 pubDate: "November 27 2026"
 heroImage: "./residues-k-hypercubes.svg"
-updatedDate: "December 28 2026"
+updatedDate: "November 29 2026"
 badge: "field notes"
 lang: "es"
 tags: ["figurate numbers", "number theory", "figuratenum", "algebraic number theory"]
