@@ -4,7 +4,8 @@ description: "Visualize figurate number sequences in modular arithmetic."
 order: 5
 ---
 
-`DiscreteViz` reduces a sequence modulo $n$ and traces the result as an orbit on a circle. Each term $a_k \bmod n$ lands on one of $n$ positions, and consecutive terms are joined by an edge $a_k \to a_{k+1}$. This was inspired by [Rogelio Pérez Buendía (2025)](https://yoyontzin.substack.com/p/espirografos-orbitas-y-relojes).
+`DiscreteViz` takes a figurate number sequence, reduces its values modulo $m$ (not to be confused with the number of sides; here, it defines the circular space), and draws the results as chords.
+This class was inspired by [Rogelio Pérez Buendía (2025)](https://yoyontzin.substack.com/p/espirografos-orbitas-y-relojes).
 
 ```python
 from figuratenum.figurate_viz import DiscreteViz

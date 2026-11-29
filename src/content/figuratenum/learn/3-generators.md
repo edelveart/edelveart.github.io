@@ -8,7 +8,8 @@ Every sequence in FigurateNum is infinite, and yet none of them are ever fully c
 
 ## Retrieving terms one at a time
 
-Each call to `next()` advances the internal state of the generator and returns the following term. We use $m = 17$ here as a small nod to Gauss, who proved that a regular $17$-gon is **constructible with ruler and compass**.
+Each call to `next()` advances the internal state of the generator and returns the following term. We use $m = 17$ here as a small nod to
+Carl Friedrich Gauß, who proved that a regular $17$-gon is [constructible with ruler and compass](https://link.springer.com/chapter/10.1007/978-1-4612-0875-4_13).
 
 ```python
 from figuratenum import FigurateNum

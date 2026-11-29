@@ -68,7 +68,7 @@ For the triangular numbers, $G_{S_3}(z) = \frac{z}{(1-z)^3}$, and for the square
 
 For $m$-gonal numbers in general, the denominator is always $(1-z)^3$, with $m$ encoded in the numerator. The degree of the denominator tracks dimension. Pyramidal numbers have $(1-z)^4$, and $k$-dimensional analogues have $(1-z)^{k+1}$.
 
-**ComplexViz** renders the phase portrait of $G_{\mathfrak{f}}(z)$ in $\mathbb{C}$, via domain coloring after [Wegert (2012)](https://doi.org/10.1007/978-3-0348-0180-5). The enhanced phase portrait makes the analytic structure directly readable:
+**ComplexViz** renders the phase portrait of $G_{\mathfrak{f}}(z)$ in $\mathbb{C}$, via **domain coloring** after [Elias Wegert (2012)](https://doi.org/10.1007/978-3-0348-0180-5). The enhanced phase portrait makes the analytic structure directly readable:
 
 - poles, typically at $z = 1$ for these families, where $|G_{\mathfrak{f}}(z)| \to \infty$
 - zeros, where $G_{\mathfrak{f}}(z) = 0$
@@ -87,8 +87,16 @@ with $r_n \in \{0, 1, \ldots, m-1\}$.
 
 Place $m$ points evenly on a circle, indexed $0$ through $m-1$. Each input $n$ is mapped to the position $r_n$, corresponding to the residue of $\mathfrak{f}(n)$ modulo $m$. A **chord is then drawn** from $n \bmod m$ to $r_n$.
 
-The resulting **directed graph on $m$ vertices** is what **DiscreteViz** draws, extending the circular modular multiplication constructions explored by [Pérez Buendía (2025)](https://yoyontzin.substack.com/p/espirografos-orbitas-y-relojes).
+The resulting **directed graph on $m$ vertices** is what **DiscreteViz** draws, extending the circular modular multiplication constructions recounted by [Pérez Buendía (2025)](https://yoyontzin.substack.com/p/espirografos-orbitas-y-relojes).
 
-Since $\mathfrak{f}$ is a polynomial with rational coefficients that takes integer values for every $n \in \mathbb{Z}$, the residue sequence $(r_n)$ is periodic for any fixed modulus $m$. Symmetry in the resulting pattern depends on the pair $(\mathfrak{f}, m)$ rather than on the sequence alone.
+## Definition
 
-> The induced mapping on $\mathbb{Z}/m\mathbb{Z}$ is not necessarily well-defined.
+More formally, for $k \ge 2$, we call a **generalized figurate number** a bilateral sequence
+
+$$
+(\mathfrak{f}(n))_{n \in \mathbb{Z}}
+=
+\left(\sum_{j=0}^{k} a_j n^j\right)_{n \in \mathbb{Z}},
+$$
+
+induced by a polynomial $\mathfrak{f}$ with rational coefficients, such that $\mathfrak{f}(\mathbb{Z}) \subseteq \mathbb{Z}$ and has a geometric interpretation (polygonal, polyhedral, etc.) when restricted to the natural numbers.

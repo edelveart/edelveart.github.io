@@ -6,7 +6,7 @@ order: 1
 
 FigurateNum ships in two installation modes: a stable core for sequence generation, and an optional extension for visualization.
 
-## Stable version
+### Stable version
 
 This includes sequence generation and core functionality, with no dependencies beyond the Python standard library.
 Requires Python `≥ 3.12`.
@@ -15,7 +15,7 @@ Requires Python `≥ 3.12`.
 pip install figuratenum
 ```
 
-## Visualization tools (experimental)
+### Visualization tools (experimental)
 
 > Visualization components are under active development and may change in future versions.
 

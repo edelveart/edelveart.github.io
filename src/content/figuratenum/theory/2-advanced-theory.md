@@ -41,6 +41,32 @@ In general, FigurateNum `generators` evaluate the polynomial sequentially over i
 
 > To date (`v3.0.0`), alternative enumerations (e.g., symmetric indexing $0, \pm1, \pm2, \ldots$) are not part of the computational model, but can be obtained by reordering evaluations.
 
+## Modular Plots
+
+The `DiscreteViz` methods have more generally $ \mathfrak{f}(n) + o \equiv r_n \pmod m$, where $o$ is an optional offset (`rotate=0` by default).
+
+On other hand, since $\mathfrak{f} \in \mathbb{Q}[X]$ that takes integer values for every $n \in \mathbb{Z}$, the residue sequence $(r_n)$ is periodic for any fixed modulus $m$. That is, there exists a positive integer $T$ such that
+$$
+    \mathfrak{f}(n + T) \equiv \mathfrak{f}(n) \pmod m
+$$
+
+ Symmetry in the resulting pattern depends on the pair $(\mathfrak{f}, m)$ rather than on the sequence alone.
+
+> The induced mapping on $\mathbb{Z}/m\mathbb{Z}$ is not necessarily well-defined.
+
+For example, consider the triangular numbers, $S_3(n) = \frac{n(n+1)}{2}$, with $m=4$. Then, $S_3(0) = 0$ and $S_3(4) = 10$.
+However, if we reduce modulo $4$, we obtain
+
+$$
+S_3(0) \equiv 0 \pmod 4, \quad S_3(4) \equiv 2 \pmod 4.
+$$
+Therefore,
+$$
+    \mathfrak{f}(0) \not\equiv \mathfrak{f}(4) \pmod 4.
+$$
+
+It can still be visualized, although both inputs represent the same point, their outputs are different. In fact, it is **not a well-defined function** in the usual sense, because the point $0$ **should have a unique destination**, but it has two, $0$ and $2$.
+
 ## Computational Representation
 
 In [Deza & Deza (2012)](https://doi.org/10.1142/8188), figurate numbers are given both **recursively** and through **closed-form polynomial** formulas.

@@ -5,7 +5,7 @@ order: 4
 ---
 
 Instead of the sequence itself, `ComplexViz` looks at its generating function $f(z)$ over the complex plane $\mathbb{C}$, exposing global structure that individual terms don't reveal on their own.
-The technique is domain coloring, producing a phase portrait following Wegert (2012).
+The technique is **domain coloring**, producing a phase portrait following [Elias Wegert (2012)](https://link.springer.com/book/10.1007/978-3-0348-0180-5).
 
 ```python
 from figuratenum.figurate_viz import ComplexViz
