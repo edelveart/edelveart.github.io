@@ -23,7 +23,7 @@ export const CARD_OP = {
   archiveTitle: "text-sm text-base-content/80",
   //   parr: "text-sm text-secondary-content",
   parr: "text-sm text-neutral-content", // Opaque
-  muteData: "text-sm text-neutral-content",
+  muteData: "text-xs text-neutral-content",
 };
 
 // DECORATION POST-BLOG BORDER
