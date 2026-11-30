@@ -4,27 +4,26 @@ description: "I'll tell you how I found zeta functions for figurate numbers, ins
 pubDate: "November 22 2026"
 heroImage: "./hero-dirichlet-trian-penta.webp"
 badge: "lab notes"
-updatedDate: "November 26 2026"
+updatedDate: "November 30 2026"
 tags: [ "figurate numbers", "riemann-zeta-function", "dirichlet series",  "figuratenum",  "bernoulli-numbers", "number theory", "phase portraits"]
 ---
 
-In the summer of this winterless year in Lima, during a geometry seminar at the [Instituto de Matemática y Ciencias Afines](https://imca.edu.pe/es/), I was thinking about what else to develop with my library for working with figurate numbers, `figuratenum`, totally inspired by the [book *Figurate Numbers* by Elena Deza and Michel Deza (2012)](https://www.worldscientific.com/worldscibooks/10.1142/8188).
+In the summer of this winterless year in Lima, I was thinking about what else to develop with my library for working with figurate numbers, [`figuratenum`](https://pypi.org/project/figuratenum/), totally inspired by the [book *Figurate Numbers*](https://www.worldscientific.com/worldscibooks/10.1142/8188) by Elena Deza and Michel Deza (2012).
 
-By March, I had brought something analytic about figurate numbers to discuss with some professors and listeners, the generating functions $G_{\mathfrak{f}}(z)$ with enhanced phase portraits (modulus lines too). Installing my library from PyPI is done with
+It has generators for computing large values lazily, directed graphs, and, in general, all sorts of **discrete** perspectives.
+But I naturally turned towards the **continuous** world, wondering:
 
-```shell
-pip install figuratenum[figurate-viz]
-```
+> What else could be interesting about these combinatorial and geometric objects beyond their spaces over the integers?
 
-> `figuratenum` currently has documentation and a list of errata for the book. [Take a look here](https://edelveart.github.io/figuratenum/)
+Yes, the generating functions $G_{\mathfrak{f}}(z)$ were right there at hand. Given my interest in modular forms and their representations, I came across enhanced phase portraits, so I set about implementing them as soon as I could.
 
-Before moving on, I want to put in context that, unlike others I've written, this one is much more classical and conservative in its methods and ideas.
+As things turned out, I had put aside, until quite recently, a suggestion I received during a seminar in late February at the [Instituto de Matemática y Ciencias Afines - IMCA](https://imca.edu.pe/en/) to use **Dirichlet series** for figurate numbers.
+
+And, of course, the recent announcement concerning the Riemann hypothesis also had something to do with it. These two things eventually became the reasons behind this note.
 
 ## Overview
 
-The first part will be brief, covering some everyday things around figurate numbers, and how questions come up along the way, while the second will focus on the more mathematically interesting aspects.
-
-To be more specific, I'll work through a **particular case of generalized Dirichlet series**; there will be three pretty images and the anecdotes that led me to these ideas, and I'll also link my first contribution to **OEIS**.
+The first part sets the anecdotal scene; the second gets into some real (and complex) mathematics. To be more specific, I'll work through a **particular case of generalized Dirichlet series**; there will be three pretty images and the anecdotes that led me to these ideas, and I'll also link my first contribution to **OEIS**.
 Of course, I'll include some special values computed using **Bernoulli numbers**, as well as some **essential propositions** and **their proofs**.
 
 Regarding the pictures, a rather beautiful analytic object available in version `3.0.0` of `figuratenum` is the **ordinary generating function** of these sequences in the style of [Wegert (2012)](https://link.springer.com/book/10.1007/978-3-0348-0180-5). In the image below, I define the one for the generalized triangular numbers $G_{S_3}(z)$. The code needed to reproduce it is extremely short.
@@ -46,7 +45,7 @@ c.visualize_plane(
 
 ## Prelude
 
-An announcement shared by IMCA said there would be a single seminar talk, given by [Prof. Andrés Chirre](https://sites.google.com/view/andreschirre/home), on Bounding partial sums of the Möbius function $\mu$, at bottom something related to the Riemann hypothesis, on **February 26** in the main lecture hall of IMCA.
+An announcement shared by IMCA said there would be a single [seminar talk](https://www.instagram.com/p/DVG4nlmDmWw/), given by [Prof. Andrés Chirre](https://sites.google.com/view/andreschirre/home), on Bounding partial sums of the Möbius function $\mu$, at bottom something related to the Riemann hypothesis, on **February 26** in the main lecture hall of IMCA.
 I decided to go practically at the last minute that I found out. So I started reading about this Möbius function; I already knew it from elementary number theory, and it's about divisibility.
 
 ### An aside on recent progress on the zeros of zeta
