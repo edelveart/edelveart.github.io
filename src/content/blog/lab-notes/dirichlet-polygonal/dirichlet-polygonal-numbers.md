@@ -16,7 +16,7 @@ It has generators for computing large values lazily, directed graphs (**discrete
 
 Yes, the generating functions $G_{\mathfrak{f}}(z)$ were right there at hand. Given my interest in modular forms and their representations, I came across enhanced phase portraits, so I set about implementing them as soon as I could.
 
-As things turned out, I had put aside, until quite recently, a suggestion I received during a seminar in late February at the [Instituto de Matemática y Ciencias Afines - IMCA](https://imca.edu.pe/en/) to use **Dirichlet series** for figurate numbers.
+As things turned out, I had left aside for a while a suggestion I received during a seminar in late February at the [Instituto de Matemática y Ciencias Afines - IMCA](https://imca.edu.pe/en/) to use **Dirichlet series** for figurate numbers.
 
 And, of course, the recent announcement concerning the Riemann hypothesis also had something to do with it. These two things eventually became the reasons behind this note.
 
