@@ -10,8 +10,7 @@ tags: [ "figurate numbers", "riemann-zeta-function", "dirichlet series",  "figur
 
 In the summer of this winterless year in Lima, I was thinking about what else to develop with my library, [`figuratenum`](https://pypi.org/project/figuratenum/), totally inspired by the [book *Figurate Numbers*](https://www.worldscientific.com/worldscibooks/10.1142/8188) by Elena Deza and Michel Deza (2012).
 
-It has generators for computing large values lazily, directed graphs, and, in general, all sorts of **discrete** perspectives.
-But I naturally turned towards the **continuous** world, wondering:
+It has generators for computing large values lazily, directed graphs (**discrete** perspectives). But I naturally turned towards the **continuous** world, wondering:
 
 > What else could be interesting about these combinatorial and geometric objects beyond their spaces over the integers?
 
