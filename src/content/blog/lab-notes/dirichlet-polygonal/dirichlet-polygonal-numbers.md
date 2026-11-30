@@ -8,7 +8,7 @@ updatedDate: "November 30 2026"
 tags: [ "figurate numbers", "riemann-zeta-function", "dirichlet series",  "figuratenum",  "bernoulli-numbers", "number theory", "phase portraits"]
 ---
 
-In the summer of this winterless year in Lima, I was thinking about what else to develop with my library for working with figurate numbers, [`figuratenum`](https://pypi.org/project/figuratenum/), totally inspired by the [book *Figurate Numbers*](https://www.worldscientific.com/worldscibooks/10.1142/8188) by Elena Deza and Michel Deza (2012).
+In the summer of this winterless year in Lima, I was thinking about what else to develop with my library, [`figuratenum`](https://pypi.org/project/figuratenum/), totally inspired by the [book *Figurate Numbers*](https://www.worldscientific.com/worldscibooks/10.1142/8188) by Elena Deza and Michel Deza (2012).
 
 It has generators for computing large values lazily, directed graphs, and, in general, all sorts of **discrete** perspectives.
 But I naturally turned towards the **continuous** world, wondering:
