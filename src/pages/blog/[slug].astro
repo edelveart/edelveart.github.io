@@ -3,14 +3,13 @@ import { type CollectionEntry, getCollection, render } from "astro:content";
 import PostLayout from "@layouts/PostLayout.astro";
 import TableOfContents from "@components/TableOfContents.astro";
 import createSlug from "@ts-config-path/lib/createSlug";
-import PhotoProfile from "@components/img-components/PhotoProfile.astro";
 import DividerNav from "@components/DividerNav.astro";
 import Arrows from "@icons/Arrows.astro";
-import RSS from "@icons/RSS.astro";
 import {
   NAV_LINKS_PAGES,
   MAX_W_CONTENT,
   GET_COLORS_METADATA,
+  BADGE_COLORS,
 } from "@styles/utilsCSS";
 
 export async function getStaticPaths() {
@@ -88,9 +87,7 @@ const { Content, headings } = await render(entry);
     <div class="not-prose mt-2 mb-5">
       <!-- TOPICS -->
       <div class="flex flex-wrap items-center gap-2">
-        <span class="mr-1 text-xs font-medium uppercase tracking-wider text-secondary/70">
-          TOPICS
-        </span>
+        <span class={`mr-1 ${BADGE_COLORS.NO_LISTED}`}>TOPICS</span>
 
         {post.tags?.map((tag) => (
           <a href={`/blog/tag/${tag}/`} class={GET_COLORS_METADATA("tags")}>

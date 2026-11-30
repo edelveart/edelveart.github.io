@@ -32,7 +32,7 @@ export const BORDER_INFO =
 // export const BLOCK_QUOTE = `text-right ${CARD_OP.muteData}`;
 
 // BADGES AND METADATA
-const metaBase = "text-xs tracking-wide uppercase font-normal";
+const metaBase = "text-xs tracking-wide uppercase font-[450]";
 export const BADGE_COLORS = {
   "field notes": `${metaBase} text-error/85`,
   "lab notes": `${metaBase} text-accent/85`,
@@ -53,7 +53,7 @@ export const BADGE_COLORS = {
   ].join(" "),
   warning: `${metaBase} text-warning/85`,
   cardsImg: `${metaBase} text-primary/85`,
-  NO_LISTED: `${metaBase} text-base-content/85`,
+  NO_LISTED: `${metaBase} text-neutral-content/85`,
 } as const;
 
 export type BadgeName = keyof typeof BADGE_COLORS;
