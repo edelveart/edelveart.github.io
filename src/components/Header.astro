@@ -7,11 +7,7 @@ const currentLang = Astro.url.pathname.startsWith("/es") ? "es" : "en";
 const langClass = (active: boolean) =>
   `
   flex items-center gap-2 no-underline
-  ${
-    active
-      ? "text-primary font-medium"
-      : "text-neutral-content hover:text-primary"
-  }
+  ${active ? "text-primary font-medium" : "text-neutral-content hover:text-primary"}
   ${transitionMenu}
   `;
 
@@ -24,9 +20,7 @@ const NAME_ID = "Edgar Delgado";
 <div
   class=`sticky ${DRAWER_BREAKPOINTS.headerMobile} top-0 z-30 w-full ${NAV_HEADER_CALC.navBarHeight} ${glassEffect}`
 >
-  <div
-    class="navbar w-full flex items-center justify-between md:px-5 sm:px-3 px-6"
-  >
+  <div class="navbar w-full flex items-center justify-between md:px-5 sm:px-3 px-6">
     <!-- LEFT -->
     <div class="navbar-start flex items-center">
       <label
@@ -46,8 +40,7 @@ const NAME_ID = "Edgar Delgado";
             stroke-linejoin="round"
             stroke-width="2.2"
             d="M0 4h15M0 10h15M0 16h15"
-          >
-          </path>
+          ></path>
         </svg>
       </label>
     </div>
@@ -55,35 +48,33 @@ const NAME_ID = "Edgar Delgado";
     <div class="navbar-center">
       <a
         href={currentLang === "en" ? "/" : "/es/"}
-        class={`font-medium text-neutral-content hover:text-primary text-sm tracking-wide ${transitionMenu}`}
+        class={`font-medium text-neutral-content hover:text-primary text-sm  ${transitionMenu}`}
       >
-        {NAME_ID}
+        {NAME_ID} Vega
       </a>
     </div>
 
     <!-- RIGHT -->
     <div class="navbar-end flex items-center text-xs tracking-wide">
-      {
-        currentLang === "es" ? (
-          <a
-            class={langClass(false)}
-            href="/"
-            title="Switch to English"
-            aria-label="Switch to English"
-          >
-            ENG
-          </a>
-        ) : (
-          <a
-            class={langClass(false)}
-            href="/es/"
-            title="Cambiar a Español"
-            aria-label="Cambiar a Español"
-          >
-            ESP
-          </a>
-        )
-      }
+      {currentLang === "es" ? (
+        <a
+          class={langClass(false)}
+          href="/"
+          title="Switch to English"
+          aria-label="Switch to English"
+        >
+          ENG
+        </a>
+      ) : (
+        <a
+          class={langClass(false)}
+          href="/es/"
+          title="Cambiar a Español"
+          aria-label="Cambiar a Español"
+        >
+          ESP
+        </a>
+      )}
     </div>
   </div>
   <!-- // PROBLEM WITH STICKY -->
@@ -98,7 +89,7 @@ const NAME_ID = "Edgar Delgado";
   <div class=`flex items-center ${marginSolved}`>
     <a
       href={currentLang == "en" ? "/" : "/es/"}
-      class=`font-medium no-underline text-neutral-content hover:text-primaryl tracking-wide ${transitionMenu}`
+      class=`font-medium no-underline text-neutral-content hover:text-primary ${transitionMenu}`
     >
       {NAME_ID}
     </a>
