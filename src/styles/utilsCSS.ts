@@ -32,12 +32,12 @@ export const BORDER_INFO =
 // export const BLOCK_QUOTE = `text-right ${CARD_OP.muteData}`;
 
 // BADGES AND METADATA
-const metaBase = "text-xs tracking-wide uppercase font-[450]";
+const metaBase = "text-xs tracking-wide uppercase font-normal";
 export const BADGE_COLORS = {
-  "field notes": `${metaBase} text-error/85`,
-  "lab notes": `${metaBase} text-accent/85`,
-  "sketch notes": `${metaBase} text-secondary/85`,
-  "misc notes": `${metaBase} text-info/85`,
+  "field notes": `${metaBase} text-secondary/85`,
+  "lab notes": `${metaBase} text-info/85`,
+  "sketch notes": `${metaBase} text-accent/85`,
+  "misc notes": `${metaBase} text-error/85`,
   //   tags: "text-sm text-primary/85 hover:text-primary underline transition-colors underline-offset-2 font-normal
   tags: [
     "inline-flex items-center",
