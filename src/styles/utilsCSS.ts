@@ -32,7 +32,7 @@ export const BORDER_INFO =
 // export const BLOCK_QUOTE = `text-right ${CARD_OP.muteData}`;
 
 // BADGES AND METADATA
-const metaBase = "text-sm tracking-wide uppercase font-light";
+const metaBase = "text-xs tracking-wide uppercase font-normal";
 export const BADGE_COLORS = {
   "field notes": `${metaBase} text-error/85`,
   "lab notes": `${metaBase} text-accent/85`,
@@ -103,8 +103,8 @@ export const NAV_HEADER_CALC = {
 
 export const BASE_LAYOUT_WIDTH = {
   // bg-red-500/10
-  // global.css  font-size: 16px for exact px.
+  // global.css  font-size: 16px for exact px. 17px now.
   generalMarginPaddins: "w-full mt-10 mb-5 px-5",
-  normalPages: "max-w-179.5",
-  blogPages: "max-w-235",
+  normalPages: "max-w-[762.5px]", // w-179.5 aprox
+  blogPages: "max-w-[998.5px]", // "max-w-235" aprox
 };
