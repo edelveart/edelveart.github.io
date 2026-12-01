@@ -11,6 +11,7 @@ import {
   MAX_W_CONTENT,
   GET_COLORS_METADATA,
   CARD_OP,
+  BADGE_COLORS,
 } from "@styles/utilsCSS";
 
 export async function getStaticPaths() {
@@ -94,16 +95,13 @@ const { Content, headings } = await render(entry);
 
   <div class={`w-full ${MAX_W_CONTENT}`}>
     <div class="not-prose mt-2 mb-5">
-      <div class="flex flex-wrap items-center gap-x-3 sm:gap-x-2 gap-y-1.5 sm:gap-y-1">
+      <div class={BADGE_COLORS.gapTags}>
         <span class={`mr-1 ${CARD_OP.muteData}`}>TOPICS</span>
 
         {post.tags?.map((tag, i) => (
-          <>
-            <a href={`/blog/tag/${tag}/`} class={GET_COLORS_METADATA("tags")}>
-              {tag}
-            </a>
-            {i !== post.tags!.length - 1 && <span>·</span>}
-          </>
+          <a href={`/blog/tag/${tag}/`} class={GET_COLORS_METADATA("tags")}>
+            {tag}
+          </a>
         ))}
       </div>
     </div>

@@ -7,12 +7,7 @@ import CardBlog from "@components/CardBlog.astro";
 // BLOG
 import createSlug from "@ts-config-path/lib/createSlug";
 import { getCollection } from "astro:content";
-import PreviousPosts from "@components/PreviousPosts.astro";
-import {
-  LABEL_HEAD_INDEX,
-  SPACES_BETWEEN_CARDS,
-  BADGE_COLORS,
-} from "@styles/utilsCSS";
+import { BADGE_COLORS } from "@styles/utilsCSS";
 import { metadataLinks } from "@ts-config-path/config";
 
 // Only Spanish Pages
@@ -25,10 +20,10 @@ const last_posts = posts.slice(0, 4);
 
 <BaseLayout title="Edgar Delgado Vega | Sistemas Matemáticos Creativos">
   <section>
-    <h2 class={LABEL_HEAD_INDEX}>Sistemas matemáticos creativos</h2>
-    <h1 class="text-4xl font-bold mb-4">Edgar Delgado</h1>
+    <!-- <h2 class={LABEL_HEAD_INDEX}>Sistemas matemáticos creativos</h2> -->
+    <h1 class="text-4xl font-bold mb-2">Edgar Delgado</h1>
 
-    <div class={`flex flex-wrap gap-x-4 gap-y-2`}>
+    <div class={`flex flex-wrap gap-x-4 sm:gap-x-3 gap-y-2 mb-8`}>
       {metadataLinks.map((link) => (
         <a
           class={BADGE_COLORS.socialLinks}
@@ -41,17 +36,21 @@ const last_posts = posts.slice(0, 4);
       ))}
     </div>
     <!-- BIO -->
-    <div class="my-8">
+    <div class="mb-8">
       <BiographyES />
     </div>
     <!-- BLOG-NOTES -->
-    <div class="flex justify-between items-center gap-2 my-5">
-      <h2 class="text-3xl font-bold">Notas</h2>
-      <div>
-        <PreviousPosts lang="es" />
+    <div class="mb-5">
+      <div class="text-3xl w-full font-bold flex justify-start">
+        <div class="flex flex-col">
+          Notas
+          <span class="translate-y-0.5 font-normal text-sm uppercase tracking-wider text-primary/80">
+            Recientes
+          </span>
+        </div>
       </div>
     </div>
-    <div class={`${SPACES_BETWEEN_CARDS.GAP}`}>
+    <div>
       {last_posts.map((post) => (
         <CardBlog
           pubDate={post.data.pubDate}
@@ -64,7 +63,7 @@ const last_posts = posts.slice(0, 4);
         />
       ))}
     </div>
-    <div class="my-8"></div>
+    <div class="mb-8"></div>
     <Experience lang="es" indices={[0, 1]} />
   </section>
 </BaseLayout>

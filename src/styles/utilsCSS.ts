@@ -17,13 +17,13 @@ export const BORDER_OPACITY = `${BASE_BORDER} hover:border-primary/40 transition
 export const BASE_BORDER_IMG = `${rounded} shadow-md shadow-base-300/15`; // .astro
 export const PROSE_IMG_BORDER = `prose-img:rounded-md prose-img:shadow-md prose-img:shadow-base-300/15`; // blog
 
-const secondaryBaseContent = "text-base-content/85";
+export const secondaryBaseContent = "text-base-content/85";
 // CARD CONTENT: BLOG + SOFTWARE
 export const CARD_OP = {
   title: "text-lg font-medium text-base-content",
   archiveTitle: "text-sm text-base-content",
   parr: `text-sm ${secondaryBaseContent}`,
-  muteData: "text-xs text-neutral-content uppercase",
+  muteData: "text-xs text-neutral-content",
 };
 
 // DECORATION POST-BLOG BORDER
@@ -40,17 +40,19 @@ export const BADGE_COLORS = {
   "misc notes": `${metaBase} text-error/85`,
   tags: [
     "inline-flex items-center",
-    "text-xs font-normal tracking-wide ",
+    "text-sm font-normal tracking-normal",
     `${secondaryBaseContent}`,
-    "no-underline hover:text-primary hover:underline hover:underline-offset-3",
+    "underline decoration-base-content/25 underline-offset-3",
     "transition-colors duration-150 ease-in-out",
+    "hover:text-primary hover:decoration-primary",
   ].join(" "),
+  gapTags: "flex flex-wrap items-center gap-x-4 sm:gap-x-3 gap-y-2 sm:gap-y-1",
   warning: `${metaBase} text-warning/85`,
   cardsImg: `${metaBase} text-primary/85`,
   NO_LISTED: `${metaBase} text-neutral-content/85`,
   socialLinks: [
     "inline-flex items-center",
-    "text-sm font-normal",
+    "text-sm font-medium",
     `${secondaryBaseContent}`,
     "no-underline",
     "transition-colors duration-150 ease-in-out",
@@ -106,7 +108,7 @@ export const NAV_HEADER_CALC = {
 export const BASE_LAYOUT_WIDTH = {
   // bg-red-500/10
   // global.css  font-size: 16px for exact px. 16px now.
-  generalMarginPaddins: "w-full mt-8 sm:mt-10 mb-8 px-4",
+  generalMarginPaddins: "w-full mt-10 mb-8 px-4",
   normalPages: "max-w-[752px]", // w-179.5 aprox
   blogPages: "max-w-[970px]", // "max-w-235" aprox
 };
