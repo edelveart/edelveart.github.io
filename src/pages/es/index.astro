@@ -9,10 +9,9 @@ import createSlug from "@ts-config-path/lib/createSlug";
 import { getCollection } from "astro:content";
 import PreviousPosts from "@components/PreviousPosts.astro";
 import {
-  BORDER_INFO,
   LABEL_HEAD_INDEX,
   SPACES_BETWEEN_CARDS,
-  GET_COLORS_METADATA,
+  BADGE_COLORS,
 } from "@styles/utilsCSS";
 import { metadataLinks } from "@ts-config-path/config";
 
@@ -32,7 +31,7 @@ const last_posts = posts.slice(0, 4);
     <div class={`flex flex-wrap gap-x-3 gap-y-2`}>
       {metadataLinks.map((link) => (
         <a
-          class={GET_COLORS_METADATA("tags")}
+          class={BADGE_COLORS.socialLinks}
           href={link.href}
           target="_blank"
           rel="noopener noreferrer"

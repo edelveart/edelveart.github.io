@@ -39,7 +39,7 @@ const tocLabel = lang === "es" ? "Tabla de Contenidos" : "Table of Contents";
     </span>
   </summary>
 
-  <nav class="not-prose w-full xl:max-h-[calc(100vh-10rem)] xl:overflow-y-auto ml-3 mt-0.5">
+  <nav class="not-prose w-full xl:max-h-[calc(100vh-10rem)] xl:overflow-y-auto ml-3 mt-0.5 pr-2">
     <ul class="mt-1 flex flex-col max-w-full">
       {filteredHeadings.map((heading) => (
         <TOCHeading heading={heading} />

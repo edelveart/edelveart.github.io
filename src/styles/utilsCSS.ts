@@ -5,7 +5,7 @@ export const LABEL_HEAD_INDEX =
 
 // Links in .astro
 export const LINKS_TO =
-  "text-primary/95 underline underline-offset-2 hover:decoration-2 hover:text-primary transition-[color,text-underline-offset,text-decoration-thickness] duration-150 ease-in-out";
+  "text-primary/90 underline underline-offset-[0.18em] decoration hover:decoration-[1.5px] hover:text-primary transition-[color,text-underline-offset,text-decoration-thickness] duration-150 ease-in-out";
 export const LINKS_TO_NO_UNDERLINE =
   "text-primary/90 hover:text-primary transition-[color] duration-150 ease-in-out";
 
@@ -37,7 +37,6 @@ export const BADGE_COLORS = {
   "lab notes": `${metaBase} text-info/85`,
   "sketch notes": `${metaBase} text-accent/85`,
   "misc notes": `${metaBase} text-error/85`,
-  //   tags: "text-sm text-primary/85 hover:text-primary underline transition-colors underline-offset-2 font-normal
   tags: [
     "inline-flex items-center",
     "rounded-md",
@@ -53,6 +52,14 @@ export const BADGE_COLORS = {
   warning: `${metaBase} text-warning/85`,
   cardsImg: `${metaBase} text-primary/85`,
   NO_LISTED: `${metaBase} text-neutral-content/85`,
+  socialLinks: [
+    "inline-flex items-center",
+    "text-xs font-medium",
+    "text-secondary-content",
+    "no-underline",
+    "transition-colors duration-150 ease-in-out",
+    "hover:text-primary hover:underline underline-offset-[0.18em]",
+  ].join(" "),
 } as const;
 
 export type BadgeName = keyof typeof BADGE_COLORS;
@@ -68,7 +75,7 @@ export const NAV_LINKS_PAGES = {
   nextRight: "justify-end",
   prevNext: "text-sm uppercase tracking-wide text-base-content/75 font-light",
   pageTitle:
-    "text-base line-clamp-2 group-hover:text-primary group-hover:underline underline-offset-2 group-hover:decoration-2 font-normal transition-[color,text-underline-offset,text-decoration-thickness] duration-150 ease-in-out",
+    "text-base line-clamp-2 group-hover:text-primary group-hover:underline underline-offset-[0.18em] group-hover:decoration-[1.5px] font-normal transition-[color,text-underline-offset,text-decoration-thickness] duration-150 ease-in-out",
   arrowSpan: "transition-colors duration-150 ease-in-out group-hover:text-primary",
 };
 export const SPACES_BETWEEN_CARDS = {
