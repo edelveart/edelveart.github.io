@@ -45,7 +45,7 @@ export const BADGE_COLORS = {
     "border border-base-content/12",
     "px-2 py-1",
     "text-xs font-normal tracking-wide",
-    "text-neutral-content",
+    "text-secondary-content",
     "no-underline",
     "transition-colors duration-150 ease-in-out",
     "hover:border-primary/40",

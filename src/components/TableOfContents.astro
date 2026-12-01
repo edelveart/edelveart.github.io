@@ -27,11 +27,12 @@ const tocLabel = lang === "es" ? "Tabla de Contenidos" : "Table of Contents";
 <details open class="toc group relative">
   <summary
     class="list-none marker:hidden cursor-pointer flex items-center gap-2
-           text-neutral-content hover:text-primary
-           transition-colors duration-150"
+           hover:text-primary text-secondary-content transition-colors duration-150"
     onclick="window.scrollTo({ top: 0})"
   >
-    <span class="text-xs font-ligth uppercase tracking-wide">{tocLabel}</span>
+    <span class="text-xs uppercase font-medium tracking-wide text-neutral-content">
+      {tocLabel}
+    </span>
 
     <span class="group-open:rotate-180 transition-transform duration-150">
       <Arrow direction="down" size="sm" />
