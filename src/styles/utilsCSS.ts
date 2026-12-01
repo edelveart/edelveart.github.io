@@ -43,7 +43,7 @@ export const BADGE_COLORS = {
     "rounded-md",
     "border border-base-content/12",
     "px-2 py-1",
-    "text-xs font-normal tracking-wide",
+    "text-xs font-normal tracking-normal",
     "text-secondary-content",
     "no-underline",
     "transition-colors duration-150 ease-in-out",
