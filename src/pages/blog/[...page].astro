@@ -60,7 +60,7 @@ const { page } = Astro.props as Props;
     </div>
 
     {page.currentPage === 1 && (
-      <section class={`grid gap-4 sm:grid-cols-2 ${BORDER_INFO} mt-2 mb-8`}>
+      <section class={`grid gap-4 sm:grid-cols-2 ${BORDER_INFO} mt-4`}>
         <div>
           <h3 class={GET_COLORS_METADATA("field notes")}>Field Notes</h3>
           <p class={CARD_OP.parr}>
@@ -100,22 +100,20 @@ const { page } = Astro.props as Props;
         <p>There are no blog posts to show at the moment. Check back later!</p>
       </div>
     ) : (
-      <div class="mt-5">
+      <div class="mt-8">
         {/* grid grid-cols-1 sm:grid-cols-2 */}
-        <div class={` ${SPACES_BETWEEN_CARDS.GAP}`}>
-          {page.data.map((post) => (
-            <CardBlog
-              title={post.data.title}
-              url={"/blog/" + createSlug(post.data.title, post.id) + "/"}
-              heroImage={post.data.heroImage}
-              desc={post.data.description}
-              target="_self"
-              badge={post.data.badge}
-              pubDate={post.data.pubDate}
-              tags={post.data.tags}
-            />
-          ))}
-        </div>
+        {page.data.map((post) => (
+          <CardBlog
+            title={post.data.title}
+            url={"/blog/" + createSlug(post.data.title, post.id) + "/"}
+            heroImage={post.data.heroImage}
+            desc={post.data.description}
+            target="_self"
+            badge={post.data.badge}
+            pubDate={post.data.pubDate}
+            tags={post.data.tags}
+          />
+        ))}
       </div>
     )}
   </article>
