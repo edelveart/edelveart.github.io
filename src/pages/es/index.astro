@@ -28,7 +28,7 @@ const last_posts = posts.slice(0, 4);
     <h2 class={LABEL_HEAD_INDEX}>Sistemas matemáticos creativos</h2>
     <h1 class="text-4xl font-bold mb-4">Edgar Delgado</h1>
 
-    <div class={`flex flex-wrap gap-x-3 gap-y-2`}>
+    <div class={`flex flex-wrap gap-x-4 gap-y-2`}>
       {metadataLinks.map((link) => (
         <a
           class={BADGE_COLORS.socialLinks}
@@ -41,7 +41,7 @@ const last_posts = posts.slice(0, 4);
       ))}
     </div>
     <!-- BIO -->
-    <div class="mt-8 mb-12">
+    <div class="my-8">
       <BiographyES />
     </div>
     <!-- BLOG-NOTES -->
@@ -64,7 +64,7 @@ const last_posts = posts.slice(0, 4);
         />
       ))}
     </div>
-    <div class="mt-12 mb-14"></div>
+    <div class="my-8"></div>
     <Experience lang="es" indices={[0, 1]} />
   </section>
 </BaseLayout>

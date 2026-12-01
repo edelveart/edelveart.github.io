@@ -72,14 +72,6 @@ const ogImage = await generateOgImage();
     >
       {title}
     </h1>
-    {updatedDate && (
-      <div class="flex items-center mb-2">
-        <span class={`${CARD_OP.muteData} whitespace-nowrap`}>
-          Updated {dayjs(updatedDate).format("ll")}
-        </span>
-      </div>
-    )}
-
     <div
       class={`prose-table:overflow-x-auto prose-table:block break-normal [&_th]:whitespace-nowrap
         ${PROSE_IMG_BORDER}`}

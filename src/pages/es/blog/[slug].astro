@@ -9,8 +9,9 @@ import {
   NAV_LINKS_PAGES,
   MAX_W_CONTENT,
   GET_COLORS_METADATA,
-  BADGE_COLORS,
+  CARD_OP,
 } from "@styles/utilsCSS";
+import dayjs from "dayjs";
 
 export async function getStaticPaths() {
   const postEntries = await getCollection("blog", ({ data }) => data.lang === "es");
@@ -83,20 +84,30 @@ const { Content, headings } = await render(entry);
       <TableOfContents headings={headings} lang={post.lang} />
     </div>
   </div>
+  {post.updatedDate && (
+    <div class="flex items-center mt-4">
+      <span class={`${CARD_OP.muteData} whitespace-nowrap`}>
+        Updated {dayjs(post.updatedDate).format("ll")}
+      </span>
+    </div>
+  )}
 
   <div class={`w-full ${MAX_W_CONTENT}`}>
     <div class="not-prose mt-2 mb-5">
-      <!-- TOPICS -->
-      <div class="flex flex-wrap items-center gap-2">
-        <span class={`mr-1 ${BADGE_COLORS.NO_LISTED}`}>TEMAS</span>
+      <div class="flex flex-wrap items-center gap-x-3 sm:gap-x-2 gap-y-1.5 sm:gap-y-1">
+        <span class={`mr-1 ${CARD_OP.muteData}`}>TEMAS</span>
 
-        {post.tags?.map((tag) => (
-          <a href={`/es/blog/tag/${tag}/`} class={GET_COLORS_METADATA("tags")}>
-            {tag}
-          </a>
+        {post.tags?.map((tag, i) => (
+          <>
+            <a href={`/blog/tag/${tag}/`} class={GET_COLORS_METADATA("tags")}>
+              {tag}
+            </a>
+            {i !== post.tags!.length - 1 && <span>·</span>}
+          </>
         ))}
       </div>
     </div>
+
     <DividerNav />
 
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">

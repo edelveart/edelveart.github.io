@@ -17,12 +17,13 @@ export const BORDER_OPACITY = `${BASE_BORDER} hover:border-primary/40 transition
 export const BASE_BORDER_IMG = `${rounded} shadow-md shadow-base-300/15`; // .astro
 export const PROSE_IMG_BORDER = `prose-img:rounded-md prose-img:shadow-md prose-img:shadow-base-300/15`; // blog
 
+const secondaryBaseContent = "text-base-content/85";
 // CARD CONTENT: BLOG + SOFTWARE
 export const CARD_OP = {
   title: "text-lg font-medium text-base-content",
-  archiveTitle: "text-sm text-base-content/80",
-  parr: "text-sm text-secondary-content",
-  muteData: "text-xs text-neutral-content",
+  archiveTitle: "text-sm text-base-content",
+  parr: `text-sm ${secondaryBaseContent}`,
+  muteData: "text-xs text-neutral-content uppercase",
 };
 
 // DECORATION POST-BLOG BORDER
@@ -39,15 +40,10 @@ export const BADGE_COLORS = {
   "misc notes": `${metaBase} text-error/85`,
   tags: [
     "inline-flex items-center",
-    "rounded-md",
-    "border border-base-content/12",
-    "px-2 py-1",
-    "text-xs font-normal tracking-normal",
-    "text-secondary-content",
-    "no-underline",
+    "text-xs font-normal tracking-wide ",
+    `${secondaryBaseContent}`,
+    "no-underline hover:text-primary hover:underline hover:underline-offset-3",
     "transition-colors duration-150 ease-in-out",
-    "hover:border-primary/40",
-    "hover:text-primary",
   ].join(" "),
   warning: `${metaBase} text-warning/85`,
   cardsImg: `${metaBase} text-primary/85`,
@@ -55,7 +51,7 @@ export const BADGE_COLORS = {
   socialLinks: [
     "inline-flex items-center",
     "text-sm font-normal",
-    "text-secondary-content",
+    `${secondaryBaseContent}`,
     "no-underline",
     "transition-colors duration-150 ease-in-out",
     "hover:text-primary hover:underline underline-offset-[0.18em]",
@@ -109,8 +105,8 @@ export const NAV_HEADER_CALC = {
 
 export const BASE_LAYOUT_WIDTH = {
   // bg-red-500/10
-  // global.css  font-size: 16px for exact px. 17px now.
-  generalMarginPaddins: "w-full mt-10 mb-5 px-5",
-  normalPages: "max-w-[762.5px]", // w-179.5 aprox
-  blogPages: "max-w-[998.5px]", // "max-w-235" aprox
+  // global.css  font-size: 16px for exact px. 16px now.
+  generalMarginPaddins: "w-full mt-8 sm:mt-10 mb-8 px-4",
+  normalPages: "max-w-[752px]", // w-179.5 aprox
+  blogPages: "max-w-[970px]", // "max-w-235" aprox
 };
