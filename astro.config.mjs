@@ -1,4 +1,4 @@
-import { defineConfig } from "astro/config";
+import { defineConfig, fontProviders } from "astro/config";
 import { unified } from "@astrojs/markdown-remark";
 // import mdx from "@astrojs/mdx"; // NOT INSTALLED (only .md content)
 import sitemap from "@astrojs/sitemap";
@@ -27,12 +27,8 @@ export default defineConfig({
         );
       },
       customPages: [
-        ...MISC_RESOURCES.map(
-          ({ href }) => "https://edelveart.github.io" + href,
-        ),
-        ...ERRATA_RESOURCES.map(
-          ({ href }) => "https://edelveart.github.io" + href,
-        ),
+        ...MISC_RESOURCES.map(({ href }) => "https://edelveart.github.io" + href),
+        ...ERRATA_RESOURCES.map(({ href }) => "https://edelveart.github.io" + href),
       ],
     }),
   ],
@@ -47,10 +43,7 @@ export default defineConfig({
       remarkPlugins: [remarkMath],
       rehypePlugins: [
         rehypeKatex,
-        [
-          rehypeExternalLinks,
-          { rel: ["noreferrer", "noopener"], target: "_blank" },
-        ],
+        [rehypeExternalLinks, { rel: ["noreferrer", "noopener"], target: "_blank" }],
       ],
     }),
 
@@ -68,6 +61,33 @@ export default defineConfig({
       ],
     },
   },
+
+  fonts: [
+    {
+      provider: fontProviders.local(),
+      name: "DM Sans",
+      cssVariable: "--font-dm-sans",
+      subsets: ["latin"],
+      options: {
+        variants: [
+          {
+            src: ["./src/assets/fonts/dm-sans.woff2"],
+            weight: "400 700",
+            style: "normal",
+          },
+        ],
+      },
+    },
+    {
+      provider: fontProviders.fontsource(),
+      name: "Geist Mono",
+      cssVariable: "--font-geist-mono",
+      subsets: ["latin"],
+      weights: [400],
+      styles: ["normal"],
+      fallbacks: ["monospace"],
+    },
+  ],
 
   image: {
     dangerouslyProcessSVG: true,

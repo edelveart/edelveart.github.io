@@ -1,0 +1,8 @@
+{
+  "plugins": ["prettier-plugin-astro"],
+  "semi": true,
+  "singleQuote": false,
+  "tabWidth": 2,
+   "printWidth": 85,
+   "objectWrap": "preserve"
+}
