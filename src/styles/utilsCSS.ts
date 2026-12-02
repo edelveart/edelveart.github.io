@@ -23,7 +23,7 @@ export const CARD_OP = {
   title: "text-lg font-medium text-base-content",
   archiveTitle: "text-sm text-base-content",
   parr: `text-sm ${secondaryBaseContent}`,
-  muteData: "text-xs text-neutral-content uppercase",
+  muteData: "text-xs text-neutral-content uppercase tracking-wide",
 };
 
 // DECORATION POST-BLOG BORDER
@@ -32,7 +32,7 @@ export const BORDER_INFO =
 // export const BLOCK_QUOTE = `text-right ${CARD_OP.muteData}`;
 
 // BADGES AND METADATA
-const metaBase = "text-xs tracking-wide uppercase font-normal";
+const metaBase = "text-xs uppercase font-normal";
 export const BADGE_COLORS = {
   "field notes": `${metaBase} text-secondary/85`,
   "lab notes": `${metaBase} text-info/85`,
