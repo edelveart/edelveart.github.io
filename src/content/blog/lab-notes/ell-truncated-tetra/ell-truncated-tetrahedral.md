@@ -6,7 +6,7 @@ heroImage: "./ell-trun-tetra-notebook.webp"
 badge: "lab notes"
 lang: "es"
 updatedDate: "November 4 2026"
-tags: [ "elliptic curves", "figurate numbers", "diophantine equation", "truncated tetrahedron", "sagemath", "number theory"]
+tags: [ "elliptic curves", "figurate numbers", "diophantine equations", "truncated tetrahedron", "sagemath", "number theory"]
 ---
 
 Hasta la **V nota** había tenido todo a la mano, ahora veremos que hay que pedir cuerda trenzada a herramientas conexas. Hoy solo tocaré los números tetraédricos truncados $\mathfrak{f}^3(n) = TS_3^3(n)$, en la curva elíptica asociada para resolver la ecuación diofántica como siempre sobre $\mathbb{Z}$. Es decir,
