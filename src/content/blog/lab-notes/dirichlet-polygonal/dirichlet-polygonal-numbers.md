@@ -272,12 +272,12 @@ You'll find the proof in the base reference (a gorgeous book) of this note [(p. 
 
 > the convention of the positive rational $B_1 = 2^{-1} $ (see the fabulous article by [Peter H. N. Luschny](https://arxiv.org/abs/2009.06743)). With my associative way of thinking, this reminded me quite a bit of what is known as the dot in Western musical notation of durations.
 
-In general, for any $S_m(n)$ I have the parametrization in the following table that I made with a bit of symbolic `algebra` in Python (I'll upload how I did it later). But first, an essential example. At $n=1$ I got
+In general, for any $S_m(n)$ I have the parametrization in the following table that I made with a bit of symbolic `algebra` in Python (I'll upload how I did it later). But first, an essential example. At $n=1$, I got
 $$
 D_{S_m}(1)  = \frac{5m}{24} - \frac{11}{12},
 $$
 
-which is indeed defined, since the shifts turn the unit point into the values $\zeta(-1)$ and $\zeta(0)$
+which is indeed defined, since the shifts turn the unit point into the values $\zeta(-1)$ and $\zeta(0)$.
 
 | $n$   | $D_{S_m}(n)$           | $n$   | $D_{S_m}(n)$                        |
 | ----- | ---------------------- | ----- | ----------------------------------- |
@@ -342,7 +342,7 @@ C^k(n m) = C^k(n) C^k(m)
 $$
 for all $n, m \in \mathbb{N}$.
 
-$\textbf{Proposition}$. The hypercubic numbers $C^k$ with $k\ge 2$ are completely multiplicative functions, and hence, for $\gcd(m,n) =1$, they are also multiplicative.
+$\textbf{Proposition}$. The hypercubic numbers $C^k(n)$ with $k\ge 2$ are completely multiplicative functions, and hence, for $\gcd(m,n) =1$, they are also multiplicative.
 
 > In fact, I've been thinking that the figurate numbers are rational linear combinations of hypercubic numbers (together with the powers $n^0$ and $n^1$).
 
@@ -418,15 +418,16 @@ $\textit{Proof}$. Homework for Sunday.
 
 One of the most beautiful activities, artistically speaking, that one can do with the computer (or by hand if you're a painter) is the representation of $\zeta(s)$ in the complex plane, something I've postponed until this moment. In part, because I haven't implemented it completely in `figuratenum` yet and I still have to decide its structure.
 
-I made the plot with `cplot` and a couple of lines of Python code. The tricky part here is calibrating to taste the limits of the $\Re(s)$ part and the $\Im(s)$ part. In the end I made it square, as funny as that sounds given what I said.
+I created the webp image with `cplot` and a couple of lines of Python code. The tricky part here is calibrating to taste the limits of the $\Re(s)$ part and the $\Im(s)$ part. In the end I made it square, as funny as that sounds given what I said.
 
 ![Dirichlet series of pentagonal numbers](./figzeta-penta.svg)
 
 If I imagine on the image, separately, for each term, that for $\zeta(s-2)$ the nontrivial zeros would lie on the line $\Re(s) = \frac{5}{2}$ and on the line $\Re(s) = \frac{3}{2}$ for $\zeta(s-1)$ (assuming the Riemann hypothesis). But, at bottom, for a point $s_0$ to be a nontrivial zero of $D_{S_5}(s)$ it **must satisfy the equation**
 $$
-3\zeta(s-2) - \zeta(s-1) = 0,
+3\zeta(s-2) - \zeta(s-1) = 0.
 $$
-in other words, a cancellation must occur between both zeta terms.
+
+In other words, a cancellation must occur between both zeta terms.
 
 ## A Diophantine-style equation
 
