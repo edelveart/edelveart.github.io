@@ -50,13 +50,13 @@ const params = Astro.params;
   title={"Notas / tag / " + params.tag}
   sideBarActiveItemID="NOTES_ACTIVE_PAGE"
 >
-  <section>
-    <div class="text-3xl w-full font-bold flex justify-start">
-      <div class="flex flex-col">
+  <article>
+    <div class="text-3xl w-full font-bold">
+      <div class="flex flex-row gap-3 items-center">
         Notas
-        <div class="text-sm uppercase tracking-wider text-primary/80">
-          <span class="font-light">{params.tag}</span>
-        </div>
+        <span class="translate-y-0.75 font-normal text-base uppercase tracking-wide text-primary/80">
+          {params.tag}
+        </span>
       </div>
     </div>
 
@@ -66,7 +66,7 @@ const params = Astro.params;
         <p>¡No hay artículos disponibles en este momento. ¡Vuelve más tarde!</p>
       </div>
     ) : (
-      <div class="mt-10">
+      <div class="mt-5">
         <div class={`${SPACES_BETWEEN_CARDS.GAP}`}>
           {page.data.map((post) => (
             <>
@@ -125,5 +125,5 @@ const params = Astro.params;
         <div />
       )}
     </div>
-  </section>
+  </article>
 </BaseLayout>
