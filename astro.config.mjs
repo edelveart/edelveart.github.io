@@ -68,6 +68,7 @@ export default defineConfig({
       name: "DM Sans",
       cssVariable: "--font-dm-sans",
       subsets: ["latin"],
+      fallbacks: ["sans-serif"],
       options: {
         variants: [
           {
