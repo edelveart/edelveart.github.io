@@ -4,7 +4,7 @@ description: "I'll tell you how I found zeta functions for figurate numbers, ins
 pubDate: "November 22 2026"
 heroImage: "./hero-dirichlet-trian-penta.webp"
 badge: "lab notes"
-updatedDate: "November 30 2026"
+updatedDate: "December 1 2026"
 tags: [ "figurate numbers", "riemann-zeta-function", "dirichlet series",  "figuratenum",  "bernoulli-numbers", "number theory", "phase portraits"]
 ---
 
@@ -18,7 +18,7 @@ Yes, the generating functions $G_{\mathfrak{f}}(z)$ were right there at hand. Gi
 
 As things turned out, I had left aside for a while a suggestion I received during a seminar in late February at the [Instituto de Matemática y Ciencias Afines - IMCA](https://imca.edu.pe/en/) to use **Dirichlet series** for figurate numbers.
 
-And, of course, the recent announcement concerning the Riemann hypothesis also had something to do with it. These two things eventually became the reasons behind this note.
+And, of course, the recent announcement concerning the Riemann hypothesis also had something to do with it. These two things eventually became the reasons for this.
 
 ## Overview
 
