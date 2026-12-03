@@ -147,13 +147,11 @@ const filteredExperiences = indices
 
 <div class={`time-line-container mb-8 grid gap-3 ${SPACING_SECTIONS}`}>
   {filteredExperiences.map((experience: Experience, index: number) => (
-    <>
-      <TimeLineElement
-        key={index}
-        title={experience.title}
-        subtitle={experience.subtitle}
-        description={experience.description}
-      />
-    </>
+    <TimeLineElement
+      key={index}
+      title={experience.title}
+      subtitle={experience.subtitle}
+      description={experience.description}
+    />
   ))}
 </div>
