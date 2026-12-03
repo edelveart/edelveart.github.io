@@ -17,7 +17,9 @@ import {
   CARD_OP,
   GET_COLORS_METADATA,
   NAV_LINKS_PAGES,
+  SPACING_SECTIONS,
 } from "@styles/utilsCSS";
+import TitlePage from "@components/TitlePage.astro";
 
 export const getStaticPaths: GetStaticPaths = async ({ paginate }) => {
   const posts = await getCollection("blog");
@@ -40,7 +42,7 @@ const { page } = Astro.props as Props;
 
 <BaseLayout title="Archive - Edgar Delgado Vega">
   <section>
-    <h1 class="text-3xl font-bold tracking-tight">Archive</h1>
+    <TitlePage>Archive</TitlePage>
 
     <div class={`${BORDER_INFO} mt-5 mb-6 text-sm text-base-content/75`}>
       <p>A chronological index of all my blog posts in English and Spanish.</p>
