@@ -418,7 +418,8 @@ $\textit{Proof}$. Homework for Sunday.
 
 One of the most beautiful activities, artistically speaking, that one can do with the computer (or by hand if you're a painter) is the representation of $\zeta(s)$ in the complex plane, something I've postponed until this moment. In part, because I haven't implemented it completely in `figuratenum` yet and I still have to decide its structure.
 
-I created the webp image with `cplot` and a couple of lines of Python code. The tricky part here is calibrating to taste the limits of the $\Re(s)$ part and the $\Im(s)$ part. In the end I made it square, as funny as that sounds given what I said.
+I created the webp image with `cplot` and a couple of lines of Python code. The tricky part here is calibrating to taste the limits of the $\Re(s)$ part and the $\Im(s)$ part.
+In the end I made it square, as funny as that sounds given what I said.
 
 ![Dirichlet series of pentagonal numbers](./figzeta-penta.svg)
 

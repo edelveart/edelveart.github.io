@@ -73,10 +73,10 @@ code {
 
 .prose :not(pre) > code {
   font-size: var(--font-size-code);
-  padding: 0.1rem 0.25rem;
+  padding: 0.5px 0.3rem;
   border-width: 0px;
   border-radius: 0.25rem;
-  background-color: rgb(from var(--color-base-content) r g b / 0.07);
+  background-color: rgb(from var(--color-base-content) r g b / 0.05);
 }
 
 pre button.my-copy-button {
@@ -142,6 +142,7 @@ pre button.my-copy-button {
 }
 
 .prose :not(div) > a {
+  font-weight: 400;
   color: rgb(from var(--color-primary) r g b / 0.9);
   text-underline-offset: 0.18em;
   transition:
