@@ -4,13 +4,13 @@ description: "I'll tell you how I found zeta functions for figurate numbers, ins
 pubDate: "November 22 2026"
 heroImage: "./hero-dirichlet-trian-penta.webp"
 badge: "lab notes"
-updatedDate: "December 1 2026"
+updatedDate: "December 3 2026"
 tags: [ "figurate numbers", "riemann-zeta-function", "dirichlet series",  "figuratenum",  "bernoulli-numbers", "number theory", "phase portraits"]
 ---
 
-In the summer of this winterless year in Lima, I was thinking about what else to develop with my library, [`figuratenum`](https://pypi.org/project/figuratenum/), totally inspired by the [book *Figurate Numbers*](https://www.worldscientific.com/worldscibooks/10.1142/8188) by Elena Deza and Michel Deza (2012).
+In the summer of this winterless year in Lima, I was thinking about what else to develop with my library [FigurateNum](https://pypi.org/project/figuratenum/), totally inspired by the [book *Figurate Numbers*](https://www.worldscientific.com/worldscibooks/10.1142/8188) by Elena Deza and Michel Deza (2012).
 
-It has generators for computing large values lazily, directed graphs (**discrete** perspectives). But I naturally turned towards the **continuous** world, wondering:
+It has generators for computing large values lazily, directed graphs (discrete perspectives). But I naturally turned towards the continuous world, wondering:
 
 > What else could be interesting about these combinatorial and geometric objects beyond their spaces over the integers?
 
@@ -22,10 +22,11 @@ And, of course, the recent announcement concerning the Riemann hypothesis also h
 
 ## Overview
 
-The first part sets the anecdotal scene; the second gets into some real (and complex) mathematics. To be more specific, I'll work through a **particular case of generalized Dirichlet series**; there will be three pretty images and the anecdotes that led me to these ideas, and I'll also link my first contribution to **OEIS**.
-Of course, I'll include some special values computed using **Bernoulli numbers**, as well as some **essential propositions** and **their proofs**.
+The first part sets the anecdotal scene; the second gets into some real (and complex) mathematics. To be more specific, I'll work through a particular case of generalized Dirichlet series; there will be three pretty images and the anecdotes that led me to these ideas, and I'll also link my first contribution to **OEIS**.
+Of course, I'll include some special values computed using **Bernoulli numbers**, as well as some essential propositions and their proofs.
 
-Regarding the pictures, a rather beautiful analytic object available in version `3.0.0` of `figuratenum` is the **ordinary generating function** of these sequences in the style of [Wegert (2012)](https://link.springer.com/book/10.1007/978-3-0348-0180-5). In the image below, I define the one for the generalized triangular numbers $G_{S_3}(z)$. The code needed to reproduce it is extremely short.
+Regarding the pictures, a rather beautiful analytic object available in version `3.0.0` of FigurateNum is the **ordinary generating function** of these sequences in the style of [Wegert (2012)](https://link.springer.com/book/10.1007/978-3-0348-0180-5).
+In the image below, I define the one for the generalized triangular numbers $G_{S_3}(z)$. The code needed to reproduce it is extremely short.
 
 ```py
 from figuratenum.figurate_viz import ComplexViz
@@ -47,18 +48,19 @@ c.visualize_plane(
 An announcement shared by IMCA said there would be a single [seminar talk](https://www.instagram.com/p/DVG4nlmDmWw/), given by [Prof. Andrés Chirre](https://sites.google.com/view/andreschirre/home), on Bounding partial sums of the Möbius function $\mu$, at bottom something related to the Riemann hypothesis, on **February 26** in the main lecture hall of IMCA.
 I decided to go practically at the last minute that I found out. So I started reading about this Möbius function; I already knew it from elementary number theory, and it's about divisibility.
 
-### An aside on recent progress on the zeros of zeta
+### An aside on recent progress on the zeros
 
-A brief aside here. Perhaps many people in Peru would be happy to know that [a 2018 paper by Andrés Chirre [GdL20]](https://arxiv.org/abs/1810.08843) is cited in an August 2026 article written with the assistance of AI by [Levent Alpöge (a former doctoral student of Manjul Bhargava) and Ralph Furman](https://arxiv.org/html/2608.13637v1), in which they prove unconditionally that
+A brief aside here. Perhaps many people in Peru would be happy to know that a 2018 paper by [Andrés Chirre [GdL20]](https://arxiv.org/abs/1810.08843) is cited in an August 2026 article written with the assistance of AI by [Levent Alpöge (a former doctoral student of Manjul Bhargava) and Ralph Furman](https://arxiv.org/html/2608.13637v1), in which they prove unconditionally that
 
 $$
 \liminf_{T \rightarrow \infty} \frac{N_0^s (T, 2T)}{N(T, 2T)} \ge \frac{2}{3},
 $$
 where $N_0^s(T, 2T)$ denotes the number of simple zeros on the critical line $\Re(s) =\frac{1}{2}$ with imaginary parts between $T$ and $2T$, while $N(T, 2T)$ counts all nontrivial zeros in the same interval, but with multiplicity.
 
-On November 20, Levent Alpöge again said he had formally proved, in a brutal amount of Lean code (17 million lines of code), the hypothesis in this open [`remark.pdf`](https://alpo.ge/remark.pdf).
+On November 20, Levent Alpöge again said he had formally proved, in a brutal amount of Lean code (17 million lines of code), the hypothesis in this open [remark.pdf](https://alpo.ge/remark.pdf).
+A few hours later, a possible solution by [Alessandro M. Masullo (*The Music of Primes*)](https://sites.google.com/view/tmotp/home), in a book of fewer than 1000 pages, surfaced before a complete review had taken place.
 
-A few hours later, a possible solution by [Alessandro M. Masullo (*The Music of Primes*), made without AI](https://sites.google.com/view/tmotp/home), surfaced before a complete review had taken place. And on November 21 this announcement came out on the [blog of Lean itself](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/).
+And on November 21 this announcement came out on the [blog of Lean itself](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/).
 
 ### Alpha version of figuratenum
 
@@ -81,11 +83,11 @@ Also, some other sequences compute faster with more terms, [you can check this e
 
 ## The day of the talk
 
-He told those of us present about the work he had been doing together with [Harald Helfgott (known for proving the weak Goldbach conjecture)](https://webusers.imj-prg.fr/~harald.helfgott/), developing an analytic method of their **own from scratch**, because there were already problems with relying on numerical values from **old articles that turned out to be miscalculated** when revised over time.
+He told those of us present about the work he had been doing together with [Harald Helfgott (known for proving the weak Goldbach conjecture)](https://webusers.imj-prg.fr/~harald.helfgott/), developing an analytic method of their own from scratch, because there were already problems with relying on numerical values from old articles that turned out to be miscalculated when revised over time.
 
 A word on the $T$ that appears in the expression above. Very loosely speaking, Chirre and Helfgott's method provides an **explicit formula for systematically improving existing bounds** as more extensive computer calculations rigorously verify that the zeros keep appearing where expected, up to greater heights $T$.
 
-Moving on. At the end of his talk, which was extremely exciting, going from one end of the blackboard to the other with enthusiastic gestures, I approached to ask him a few questions about the kind of **zeta functions of figurate numbers** that I had written the day before in a great hurry.
+Moving on. At the end of his talk, which was extremely exciting, going from one end of the blackboard to the other with enthusiastic gestures, I approached to ask him a few questions about the kind of zeta functions of figurate numbers that I had written the day before in a great hurry.
 
 Although I had never been interested in the Riemann zeta function, except as general knowledge from the real harmonic series and the harmonic numbers $H_n$, I then imagined a sort of figurate zeta
 $$
@@ -242,7 +244,7 @@ $$
 
 To begin with, it converges absolutely for $\Re(s) > 3$. Likewise, by the same properties of zeta, it is meromorphic on $\mathbb{C}$ with simple poles at $s=2$ and $s=3$ (for $m \neq 4$).
 
-To compute the triangular numbers $S_3(n)$ with `figuratenum`, it's enough to do
+To compute the triangular numbers $S_3(n)$ with FigurateNum, it's enough to do
 
 ```py
 from figuratenum import FigurateNum
@@ -252,17 +254,17 @@ print([next(seq) for _ in range(100)])
 # [1, 3, 6, 10, 15, 21, 28, 36, 45, 55, ...]
 ```
 
-Well, I'm still preparing, in a separate note, a **couple of ideas** from my personal view of the Bernoulli numbers; it will still take some time.
+Well, I'm still preparing, in a separate note, a couple of ideas from my personal view of the Bernoulli numbers; it will still take some time.
 
 The only thing I'll mention for what comes in this note is that the zeta function $\zeta(s)$ is related, on the one hand, to the prime numbers $p$ through what is the Euler product $ \prod_{p}\left(1-\frac{1}{p^s}\right)^{-1}$, where $\operatorname{Re}(s)>1.$  Yes, at some point I'll also have to rewrite this object for myself.
 
-And, on the other hand, to special values at certain integer points. The **Riemann hypothesis**, for instance, has special interest on a line called critical, $\Re(s)= \frac{1}{2}$ (there is also the critical band in music, just kidding, it's simply a band). The story is highly well known.
+And, on the other hand, to special values at certain integer points. The Riemann hypothesis, for instance, has special interest on a line called critical, $\Re(s)= \frac{1}{2}$ (there is also the critical band in music, just kidding, it's simply a band). The story is highly well known.
 
 I figured that for the figurate numbers, in a first stage it is enough for what comes next to take the trivial values; that is,
 
 > The values at the points $\zeta(-n)$, where $n$ is a natural number or zero.
 
-But as you surely think, how do we compute them one by one? Well, there are the **Bernoulli numbers**. To compute each $-n$ in the zeta function, the following identity applies
+But as you surely think, how do we compute them one by one? Well, there are the Bernoulli numbers. To compute each $-n$ in the zeta function, the following identity applies
 
 $$
 \zeta(-n) = - \frac{B_{n+1}}{n+1}, \quad  n \in \mathbb{N}_0.
