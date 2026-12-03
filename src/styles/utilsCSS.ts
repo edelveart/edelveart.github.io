@@ -109,8 +109,8 @@ export const DRAWER_BREAKPOINTS = {
 };
 
 export const NAV_HEADER_CALC = {
-  sideBarTop: "top-[64px]",
-  navBarHeight: "h-[64px]",
+  sideBarTop: "top-[52px]",
+  navBarHeight: "h-[52px]",
 };
 
 export const BASE_LAYOUT_WIDTH = {

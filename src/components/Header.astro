@@ -12,7 +12,6 @@ const langClass = (active: boolean) =>
   `;
 
 const glassEffect = "bg-base-100/50 backdrop-blur-md relative";
-const marginSolved = "py-1";
 const NAME_ID = "Edgar Delgado";
 ---
 
@@ -20,7 +19,7 @@ const NAME_ID = "Edgar Delgado";
 <div
   class=`sticky ${DRAWER_BREAKPOINTS.headerMobile} top-0 z-30 w-full ${NAV_HEADER_CALC.navBarHeight} ${glassEffect}`
 >
-  <div class="navbar w-full flex items-center justify-between md:px-5 sm:px-3 px-6">
+  <div class="navbar min-h-0 h-full py-0 w-full flex items-center justify-between md:px-5 sm:px-3 px-6">
     <!-- LEFT -->
     <div class="navbar-start flex items-center">
       <label
@@ -86,7 +85,7 @@ const NAME_ID = "Edgar Delgado";
   class={`${DRAWER_BREAKPOINTS.headerPC} items-center justify-between sticky top-0 z-30 px-8  ${NAV_HEADER_CALC.navBarHeight} ${glassEffect}`}
 >
   <!-- LEFT -->
-  <div class=`flex items-center ${marginSolved}`>
+  <div class=`flex items-center `>
     <a
       href={currentLang == "en" ? "/" : "/es/"}
       class=`font-medium no-underline text-neutral-content hover:text-primary ${transitionMenu}`
@@ -96,7 +95,7 @@ const NAME_ID = "Edgar Delgado";
   </div>
 
   <!-- RIGHT -->
-  <div class=`flex items-center gap-3 text-sm  ${marginSolved}`>
+  <div class=`flex items-center gap-3 text-sm  `>
     <a href="/" class={langClass(currentLang === "en")}>
       <!-- <span class={`${englishFlag}`}></span> -->
       English
