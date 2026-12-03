@@ -5,7 +5,12 @@ const hasSubtitle = Astro.slots.has("subtitle");
 ---
 
 <Tag
-  class:list={["flex w-full flex-row items-center gap-3 font-bold", size, mt, mb]}
+  class:list={[
+    "flex w-full flex-row items-center gap-3 font-semibold",
+    size,
+    mt,
+    mb,
+  ]}
 >
   <slot />
 

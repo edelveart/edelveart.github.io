@@ -9,6 +9,7 @@ import {
   CARD_OP,
   GET_COLORS_METADATA,
   PROSE_IMG_BORDER,
+  BLOG_WEIGHT_FONTS,
 } from "@styles/utilsCSS";
 
 export interface Props extends BlogSchema {
@@ -67,14 +68,16 @@ const ogImage = await generateOgImage();
         <span class={GET_COLORS_METADATA(badge)}>{badge}</span>
       </div>
     </div>
+
     <h1
-      class={`title mt-2 mb-1.5 text-3xl font-bold break-normal text-primary ${MAX_W_CONTENT}`}
+      class={`title mt-2 mb-2 text-3xl ${BLOG_WEIGHT_FONTS.title} break-normal text-primary ${MAX_W_CONTENT}`}
     >
       {title}
     </h1>
+
     <div
       class={`prose-table:overflow-x-auto prose-table:block break-normal [&_th]:whitespace-nowrap
-        ${PROSE_IMG_BORDER}`}
+        ${PROSE_IMG_BORDER}  ${BLOG_WEIGHT_FONTS.subTitles}`}
     >
       <slot />
     </div>

@@ -4,6 +4,13 @@ export const LABEL_HEAD_INDEX =
   "text-xs uppercase tracking-wider font-medium text-primary/80 mb-1";
 
 export const SPACING_SECTIONS = "mb-6 sm:mb-10";
+
+export const fontTitlesWeights = "font-semibold";
+export const BLOG_WEIGHT_FONTS = {
+  title: fontTitlesWeights,
+  subTitles: "prose-h2:font-semibold prose-h3:font-semibold",
+};
+
 // Links in .astro
 export const LINKS_TO =
   "text-primary/90 underline underline-offset-[0.18em] decoration hover:decoration-[1.5px] hover:text-primary transition-[color,text-underline-offset,text-decoration-thickness] duration-150 ease-in-out";
@@ -53,7 +60,7 @@ export const BADGE_COLORS = {
   NO_LISTED: `${metaBase} text-neutral-content/85`,
   socialLinks: [
     "inline-flex items-center",
-    "text-sm font-medium",
+    "text-sm font-[500]",
     `${secondaryBaseContent}`,
     "no-underline",
     "transition-colors duration-150 ease-in-out",

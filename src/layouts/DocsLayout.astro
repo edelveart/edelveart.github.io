@@ -1,5 +1,9 @@
 ---
-import { PROSE_IMG_BORDER, MAX_W_CONTENT } from "@styles/utilsCSS";
+import {
+  PROSE_IMG_BORDER,
+  MAX_W_CONTENT,
+  BLOG_WEIGHT_FONTS,
+} from "@styles/utilsCSS";
 import BaseLayout from "./BaseLayout.astro";
 
 const { title, description } = Astro.props;
@@ -7,10 +11,14 @@ const { title, description } = Astro.props;
 
 <BaseLayout title={title} description={description} ogType="article">
   <article class="prose">
-    <h1 class="title text-3xl font-bold wrap-break-word text-primary">{title}</h1>
+    <h1
+      class={`title text-3xl font-bold wrap-break-word text-primary ${BLOG_WEIGHT_FONTS.title}`}
+    >
+      {title}
+    </h1>
     <div class={MAX_W_CONTENT}>
       <div
-        class=`prose-table:overflow-x-auto prose-table:block break-normal ${PROSE_IMG_BORDER}`
+        class=`prose-table:overflow-x-auto prose-table:block break-normal ${BLOG_WEIGHT_FONTS.subTitles} ${PROSE_IMG_BORDER}`
       >
         <slot />
       </div>
