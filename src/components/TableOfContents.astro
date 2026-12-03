@@ -27,20 +27,18 @@ const tocLabel = lang === "es" ? "Tabla de Contenidos" : "Table of Contents";
 <details open class="toc group relative">
   <summary
     class="list-none marker:hidden cursor-pointer flex items-center gap-2
-           hover:text-primary text-secondary-content transition-colors duration-150"
+           hover:text-accent text-secondary-content transition-colors duration-150"
     onclick="window.scrollTo({ top: 0})"
   >
-    <span class="text-xs uppercase font-medium tracking-wide text-neutral-content">
-      {tocLabel}
-    </span>
+    <span class="text-xs uppercase font-medium tracking-wide">{tocLabel}</span>
 
     <span class="group-open:rotate-180 transition-transform duration-150">
       <Arrow direction="down" size="sm" />
     </span>
   </summary>
 
-  <nav class="not-prose w-full xl:max-h-[calc(100vh-10rem)] xl:overflow-y-auto ml-3 mt-0.5 pr-2">
-    <ul class="mt-1 flex flex-col max-w-full">
+  <nav class="not-prose w-full xl:max-h-[calc(100vh-10rem)] xl:overflow-y-auto pr-2">
+    <ul class="mt-2 flex flex-col max-w-full">
       {filteredHeadings.map((heading) => (
         <TOCHeading heading={heading} />
       ))}
@@ -110,7 +108,7 @@ const tocLabel = lang === "es" ? "Tabla de Contenidos" : "Table of Contents";
     //   passive: true,
     // });
 
-    window.addEventListener("scrollend", updateActiveHeading);
+    window.addEventListener("scroll", updateActiveHeading); // scrollend alternative
     window.addEventListener("resize", updateActiveHeading);
     updateActiveHeading();
   }

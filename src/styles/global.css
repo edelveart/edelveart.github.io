@@ -155,19 +155,7 @@ pre button.my-copy-button {
   text-decoration-thickness: 1.5px;
 }
 
-/* TOC */
-.prose .toc a {
-    color: var(--color-neutral-content);
-  /* color: rgb(from var(--color-primary) r g b / 0.75); */
-}
-
-.prose .toc a:hover {
-   color: rgb(from var(--color-primary) r g b / 1);
-}
-.prose .toc li.active-heading a {
-  color: var(--color-primary);
-  font-weight: 500;
-}
+/* TOC margin  */
 
 .prose h2,
 .prose h3 {

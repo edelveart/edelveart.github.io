@@ -118,5 +118,5 @@ export const BASE_LAYOUT_WIDTH = {
   // global.css  font-size: 16px for exact px. 16px now.
   generalMarginPaddins: "w-full mt-8 sm:mt-10 mb-8 px-4",
   normalPages: "max-w-[752px]", // w-179.5 aprox
-  blogPages: "max-w-[970px]", // "max-w-235" aprox
+  blogPages: "max-w-[896px]", // "max-w-235" aprox
 };
