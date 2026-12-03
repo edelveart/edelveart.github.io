@@ -23,7 +23,8 @@ También llevo mucho tiempo pensando en este tipo de cuestión, que tiene que ve
 
 ## Sobre los números figurados
 
-En más notas he ido puliendo mi definición de número figurado, por ejemplo en esta [nota sobre series de Dirichlet generalizadas](https://edelveart.github.io/blog/dirichlet-series-of-figurate-numbers-and-riemann-zeta-functions/) con $\lambda(n) = \int_{1}^{n} \frac{1}{u}du$. El espacio $\mathbb{D}_{\mathrm{log}}$ que contiene expresiones  $\sum_{n\ge 1}\mathfrak{f}(n) n^{-s}$ es, bajo el sol estival, el $\mathbb{Q}$-espacio vectorial generado por las funciones zeta desplazadas $\zeta(s-j)$; es decir, cada elemento es una combinación lineal finita de ellas con coeficientes en $\mathbb{Q}$.
+En más notas he ido puliendo mi definición de número figurado, por ejemplo en esta [nota sobre series de Dirichlet generalizadas](https://edelveart.github.io/blog/dirichlet-series-of-figurate-numbers-and-riemann-zeta-functions/) con $\lambda(n) = \int_{1}^{n} \frac{1}{u}du$.
+El espacio $\mathbb{D}_{\mathrm{log}}$ que contiene expresiones  $\sum_{n\ge 1}\mathfrak{f}(n) n^{-s}$ es, bajo el sol estival, el $\mathbb{Q}$-espacio vectorial generado por las funciones zeta desplazadas $\zeta(s-j)$; es decir, cada elemento es una combinación lineal finita de ellas con coeficientes en $\mathbb{Q}$.
 
 Retomo lo expuesto, los números figurados son polinomios $\mathfrak{f} \in \mathbb{Q}[X]$ de grado $k \ge 2$. Los que llamo clásicos, los que toman $\mathfrak{f}: \mathbb{N} \rightarrow \mathbb{N}$, tienen una interpretación geométrica de puntos.
 Una primera propiedad que considero interesante en todos ellos, es que forman sucesiones estrictamente crecientes (generalizados no tienen porqué satisfacer esto), y les puedo asociar la sucesión unilateral
