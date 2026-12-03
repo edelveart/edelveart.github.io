@@ -3,6 +3,7 @@ const rounded = "rounded-md";
 export const LABEL_HEAD_INDEX =
   "text-xs uppercase tracking-wider font-medium text-primary/80 mb-1";
 
+export const SPACING_SECTIONS = "mb-6 sm:mb-10";
 // Links in .astro
 export const LINKS_TO =
   "text-primary/90 underline underline-offset-[0.18em] decoration hover:decoration-[1.5px] hover:text-primary transition-[color,text-underline-offset,text-decoration-thickness] duration-150 ease-in-out";

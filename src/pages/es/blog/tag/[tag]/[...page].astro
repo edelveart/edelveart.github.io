@@ -7,6 +7,8 @@ import Arrows from "@icons/Arrows.astro";
 import DividerNav from "@components/DividerNav.astro";
 import type { GetStaticPaths } from "astro";
 import type { CollectionEntry } from "astro:content";
+import TitlePage from "@components/TitlePage.astro";
+
 import {
   BORDER_INFO,
   SPACES_BETWEEN_CARDS,
@@ -51,14 +53,10 @@ const params = Astro.params;
   sideBarActiveItemID="NOTES_ACTIVE_PAGE"
 >
   <article>
-    <div class="text-3xl w-full font-bold">
-      <div class="flex flex-row gap-3 items-center">
-        Notas
-        <span class="translate-y-0.75 font-normal text-base uppercase tracking-wide text-primary/80">
-          {params.tag}
-        </span>
-      </div>
-    </div>
+    <TitlePage>
+      Notas
+      <Fragment slot="subtitle">{params.tag}</Fragment>
+    </TitlePage>
 
     {page.data.length === 0 ? (
       <div class={`bg-base-200 ${BORDER_INFO} w-full p-4 min-w-full`}>

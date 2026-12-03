@@ -10,6 +10,7 @@ import {
   SPACES_BETWEEN_CARDS,
   LABEL_HEAD_INDEX,
   BADGE_COLORS,
+  SPACING_SECTIONS,
 } from "@styles/utilsCSS";
 import DividerNav from "@components/DividerNav.astro";
 
@@ -87,6 +88,7 @@ const figurateNumPosts = figurateNumTitles
   .filter(Boolean);
 
 import { LINKS_TO, CARD_OP, BORDER_OPACITY } from "@styles/utilsCSS";
+import TitlePage from "@components/TitlePage.astro";
 const CARD_BUTTONS = {
   container: `${SPACES_BETWEEN_CARDS.PADDING} flex flex-col h-full min-h-52 ${BASE_BORDER}`,
   title: `${CARD_OP.title}`,
@@ -105,9 +107,9 @@ const CARD_BUTTONS = {
 >
   <article>
     <h2 class={LABEL_HEAD_INDEX}>Documentation</h2>
-    <h1 class="text-3xl font-bold mb-2">Figuratenum</h1>
+    <TitlePage mb="mb-2">Figuratenum</TitlePage>
 
-    <div class={`flex flex-wrap gap-x-4 gap-y-2`}>
+    <div class={`flex flex-wrap gap-x-4 gap-y-2 ${SPACING_SECTIONS}`}>
       {metadataLinks.map((link) => (
         <a
           class={BADGE_COLORS.socialLinks}
@@ -120,7 +122,7 @@ const CARD_BUTTONS = {
       ))}
     </div>
 
-    <p class="mb-4 mt-8">
+    <p class="mb-4">
       <strong>FigurateNum</strong> generates and visualizes 235+ plane, space, and
       multidimensional figurate number sequences and families, from polygonal numbers
       to Platonic solids and higher-dimensional analogues.

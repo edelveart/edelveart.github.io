@@ -1,5 +1,6 @@
 ---
-import { GAP_LIST_RESOURCES } from '@styles/utilsCSS';
+import TitlePage from "@components/TitlePage.astro";
+import { GAP_LIST_RESOURCES, SPACING_SECTIONS } from "@styles/utilsCSS";
 
 interface Props {
   title: string;
@@ -8,10 +9,9 @@ interface Props {
 const { title } = Astro.props;
 ---
 
-<section class="mb-5">
-  <h2 class="text-2xl font-semibold">{title}</h2>
-    <ul class={`flex flex-col ${GAP_LIST_RESOURCES}`}>
-
-
-  </ul>
+<section class={SPACING_SECTIONS}>
+  <TitlePage tag="h2" size="text-2xl">
+    {title}
+  </TitlePage>
+  <ul class={`flex flex-col ${GAP_LIST_RESOURCES}`}></ul>
 </section>

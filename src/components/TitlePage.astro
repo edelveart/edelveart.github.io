@@ -1,0 +1,17 @@
+---
+const { tag: Tag = "h1", size = "text-3xl", mt = "mt-0", mb = "mb-5" } = Astro.props;
+
+const hasSubtitle = Astro.slots.has("subtitle");
+---
+
+<Tag
+  class:list={["flex w-full flex-row items-center gap-3 font-bold", size, mt, mb]}
+>
+  <slot />
+
+  {hasSubtitle && (
+    <span class="translate-y-0.75 text-base font-normal uppercase tracking-wide text-primary/80">
+      <slot name="subtitle" />
+    </span>
+  )}
+</Tag>

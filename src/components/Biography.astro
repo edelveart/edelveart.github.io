@@ -1,9 +1,9 @@
 ---
 import { routeEnglish } from "@ts-config-path/lib/menu";
-import { LINKS_TO } from "@styles/utilsCSS";
+import { LINKS_TO, SPACING_SECTIONS } from "@styles/utilsCSS";
 ---
 
-<section class="break-normal hyphens-auto">
+<section class={`break-normal hyphens-auto ${SPACING_SECTIONS}`}>
   <p class="mb-4">
     I build creative systems to explore math, computation, and music through
     analogies. I ask myself questions out loud and think in arrows. My{" "}
@@ -38,9 +38,6 @@ import { LINKS_TO } from "@styles/utilsCSS";
     </a>
     .
   </p>
-  <!-- <div class="my-8">
-    <HeroTopProjects />
-  </div> -->
   <p class="mb-4">
     I have served as a{" "}
     <a

@@ -3,13 +3,20 @@ interface Props {
   title: string;
 }
 import { BULLET_SQUARE_LIST } from "@ts-config-path/pages/about.astro";
-import { GAP_LIST_RESOURCES, LINKS_TO_NO_UNDERLINE } from "@styles/utilsCSS";
+import {
+  GAP_LIST_RESOURCES,
+  LINKS_TO_NO_UNDERLINE,
+  SPACING_SECTIONS,
+} from "@styles/utilsCSS";
+import TitlePage from "@components/TitlePage.astro";
 
 const { title } = Astro.props;
 ---
 
-<section class="mb-5">
-  <h2 class="text-2xl font-semibold my-5">{title}</h2>
+<section class={SPACING_SECTIONS}>
+  <TitlePage tag="h2" size="text-2xl">
+    {title}
+  </TitlePage>
   <ul class={`flex flex-col ${GAP_LIST_RESOURCES}`}>
     <li class={BULLET_SQUARE_LIST.li}>
       <span class={BULLET_SQUARE_LIST.span}></span>

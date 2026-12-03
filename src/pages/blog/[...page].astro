@@ -13,8 +13,10 @@ import {
   GET_COLORS_METADATA,
   SPACES_BETWEEN_CARDS,
   CARD_OP,
+  SPACING_SECTIONS,
 } from "@styles/utilsCSS";
 import { routeEnglish } from "@ts-config-path/lib/menu";
+import TitlePage from "@components/TitlePage.astro";
 
 export const getStaticPaths: GetStaticPaths = async ({ paginate }) => {
   const posts = await getCollection("blog", ({ data }) => data.lang !== "es");
@@ -43,8 +45,8 @@ const { page } = Astro.props as Props;
   sideBarActiveItemID="NOTES_ACTIVE_PAGE"
 >
   <article>
-    <div class="flex w-full items-start justify-between gap-2">
-      <h2 class="shrink-0 text-3xl font-bold">Notes</h2>
+    <div class="flex w-full items-start justify-between gap-2 }">
+      <TitlePage mb={SPACING_SECTIONS}>Notes</TitlePage>
 
       <a
         class={`${NAV_LINKS_PAGES.aLink} ${NAV_LINKS_PAGES.nextRight} flex max-w-[65%] items-start`}
@@ -63,7 +65,9 @@ const { page } = Astro.props as Props;
     </div>
 
     {page.currentPage === 1 && (
-      <section class={`grid gap-4 sm:grid-cols-2 ${BORDER_INFO} mt-4`}>
+      <section
+        class={`grid gap-4 sm:grid-cols-2 ${BORDER_INFO} ${SPACING_SECTIONS}`}
+      >
         <div>
           <h3 class={GET_COLORS_METADATA("field notes")}>Field Notes</h3>
           <p class={CARD_OP.parr}>
@@ -103,8 +107,7 @@ const { page } = Astro.props as Props;
         <p>There are no blog posts to show at the moment. Check back later!</p>
       </div>
     ) : (
-      <div class="mt-8">
-        {/* grid grid-cols-1 sm:grid-cols-2 */}
+      <div>
         {page.data.map((post) => (
           <CardBlog
             title={post.data.title}

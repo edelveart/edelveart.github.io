@@ -7,8 +7,9 @@ import CardBlog from "@components/CardBlog.astro";
 // BLOG
 import createSlug from "@ts-config-path/lib/createSlug";
 import { getCollection } from "astro:content";
-import { BADGE_COLORS } from "@styles/utilsCSS";
+import { BADGE_COLORS, SPACING_SECTIONS } from "@styles/utilsCSS";
 import { metadataLinks } from "@ts-config-path/config";
+import TitlePage from "@components/TitlePage.astro";
 
 // Only Spanish Pages
 const posts = (await getCollection("blog"))
@@ -21,9 +22,11 @@ const last_posts = posts.slice(0, 4);
 <BaseLayout title="Edgar Delgado Vega · Creative Math Systems">
   <section>
     <!-- <h2 class={LABEL_HEAD_INDEX}>Sistemas matemáticos creativos</h2> -->
-    <h1 class="text-4xl font-bold mb-2">Edgar Delgado</h1>
+    <TitlePage size="text-4xl" mb="mb-2">
+      Edgar Delgado
+    </TitlePage>
 
-    <div class={`flex flex-wrap gap-x-4 sm:gap-x-3 gap-y-2 mb-8`}>
+    <div class={`flex flex-wrap gap-x-4 sm:gap-x-3 gap-y-2 ${SPACING_SECTIONS}`}>
       {metadataLinks.map((link) => (
         <a
           class={BADGE_COLORS.socialLinks}
@@ -35,22 +38,15 @@ const last_posts = posts.slice(0, 4);
         </a>
       ))}
     </div>
-    <!-- BIO -->
-    <div class="mb-8">
-      <BiographyES />
-    </div>
-    <!-- BLOG-NOTES -->
-    <div class="mb-5">
-      <div class="text-3xl w-full font-bold flex justify-start">
-        <div class="flex flex-row gap-3 items-center">
-          Notas
-          <span class="translate-y-0.75 font-normal text-base uppercase tracking-wide text-primary/80">
-            Recientes
-          </span>
-        </div>
-      </div>
-    </div>
-    <div>
+
+    <BiographyES />
+
+    <TitlePage>
+      Notas
+      <Fragment slot="subtitle">Recientes</Fragment>
+    </TitlePage>
+
+    <div class={SPACING_SECTIONS}>
       {last_posts.map((post) => (
         <CardBlog
           pubDate={post.data.pubDate}
@@ -63,7 +59,7 @@ const last_posts = posts.slice(0, 4);
         />
       ))}
     </div>
-    <div class="mb-8"></div>
+
     <Experience lang="es" indices={[0, 1]} />
   </section>
 </BaseLayout>

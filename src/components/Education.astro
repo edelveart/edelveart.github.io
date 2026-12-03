@@ -1,5 +1,6 @@
 ---
 import TimeLine from "@components/TimeLine.astro";
+import TitlePage from "./TitlePage.astro";
 
 type Language = "en" | "es";
 
@@ -50,12 +51,12 @@ const { lang = "en" } = Astro.props;
 const educationItems = education[lang];
 ---
 
-<section class="my-5" id="EDUCATION">
-  <div class="text-2xl w-full font-semibold flex items-center mt-10 mb-5">
+<section id="EDUCATION">
+  <TitlePage tag="h2" size="text-2xl">
     {lang === "es" ? "Educación" : "Education"}
-  </div>
+  </TitlePage>
 
-  <div class="time-line-container grid gap-3 mb-0 mt-5">
+  <div class="time-line-container grid gap-3">
     {educationItems.map((item, index) => (
       <TimeLine
         key={index}

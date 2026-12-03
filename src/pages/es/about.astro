@@ -7,20 +7,16 @@ import { routeSpanish } from "@ts-config-path/lib/menu";
 import SonicPiModFormsImage from "@components/img-components/SonicPiModFormsImage.astro";
 import FigurateNumImages from "@components/img-components/FigurateNumImages.astro";
 import { BULLET_SQUARE_LIST } from "../about.astro";
-import { CARD_OP, LINKS_TO } from "@styles/utilsCSS";
+import { LINKS_TO, SPACING_SECTIONS } from "@styles/utilsCSS";
+import TitlePage from "@components/TitlePage.astro";
 ---
 
 <!-- https://math.uchicago.edu/~chonoles/miscellany/quotations/ -->
 <BaseLayout title="About me · Edgar Delgado Vega">
   <section>
-    <div class="text-3xl w-full font-bold flex items-center">¿Quién soy?</div>
+    <TitlePage mb={SPACING_SECTIONS}>¿Quién soy?</TitlePage>
 
-    <article class="mt-8">
-      <blockquote class={`text-neutral-content text-xs tracking-wide mb-4`}>
-        La geometría determina la aritmética.
-        <p>— M. Hindry y J. Silverman</p>
-      </blockquote>
-
+    <article>
       <p class="mb-4">
         Soy Edgar Delgado Vega, músico nacido en Lima, Perú, que desarrolla{" "}
         <a class={LINKS_TO} id="projects" href={routeSpanish.projects}>
@@ -47,9 +43,11 @@ import { CARD_OP, LINKS_TO } from "@styles/utilsCSS";
       <!-- <Code code={`pip install figuratenum`} lang="shell" theme="catppuccin-mocha" /> -->
       <FigurateNumImages />
 
-      <h2 class="text-2xl my-5 font-semibold">Intereses</h2>
+      <TitlePage tag="h2" size="text-2xl">
+        Intereses
+      </TitlePage>
 
-      <p class="mb-4">
+      <p class="mb-5">
         Trabajo con estructuras de la teoría de números como base para la composición
         musical asistida por ordenador. En mis inicios me orienté hacia la teoría
         explicativa, pero pronto me incliné hacia modelos exploratorios, en los que
@@ -57,7 +55,7 @@ import { CARD_OP, LINKS_TO } from "@styles/utilsCSS";
         con la práctica musical canónica.
       </p>
 
-      <ul class="mb-10 flex flex-col gap-y-2">
+      <ul class="mb-8 flex flex-col gap-y-2">
         <li class={BULLET_SQUARE_LIST.li}>
           <span class={BULLET_SQUARE_LIST.span}></span>
           Teoría Matemática de la Música
@@ -70,7 +68,7 @@ import { CARD_OP, LINKS_TO } from "@styles/utilsCSS";
       </ul>
 
       <h2 class="text-2xl my-5 font-semibold">Experiencia</h2>
-      <p class="mb-10">
+      <p class="mb-8">
         Tengo experiencia docente a nivel de pregrado y posgrado, especialmente en
         programación en vivo (<em>live coding</em>) y musicología enfocada a la
         tecnología. Puedes leer los comentarios de mi práctica docente{" "}
@@ -90,7 +88,10 @@ import { CARD_OP, LINKS_TO } from "@styles/utilsCSS";
       alt="GitHub Stats"
       class="rounded-lg py-6"
     /> -->
-
+      <!-- <blockquote class={`text-neutral-content text-xs tracking-wide mb-4`}>
+        La geometría determina la aritmética.
+        <p>— M. Hindry y J. Silverman</p>
+      </blockquote> -->
       <!-- <blockquote class={`${CARD_OP.muteData}  balance mb-4`}>
         El conocimiento preciso del comportamiento de una función analítica cerca de
         sus puntos singulares es una fuente de teoremas en teoría de números.

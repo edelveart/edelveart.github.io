@@ -4,9 +4,10 @@ import ListOfSkills from "@components/ListOfSkills.astro";
 import { techSkillsEnglish } from "@components/ListOfSkills.astro";
 import Education from "@components/Education.astro";
 import { routeEnglish } from "@ts-config-path/lib/menu";
-import { CARD_OP, LINKS_TO } from "@styles/utilsCSS";
+import { LINKS_TO, SPACING_SECTIONS } from "@styles/utilsCSS";
 import SonicPiModFormsImage from "@components/img-components/SonicPiModFormsImage.astro";
 import FigurateNumImages from "@components/img-components/FigurateNumImages.astro";
+import TitlePage from "@components/TitlePage.astro";
 export const BULLET_SQUARE_LIST = {
   li: "flex items-center gap-2",
   span: "w-1.25 h-1.25 bg-primary/30 rounded-[1.5px] shrink-0",
@@ -16,14 +17,9 @@ export const BULLET_SQUARE_LIST = {
 <!-- https://math.uchicago.edu/~chonoles/miscellany/quotations/ -->
 <BaseLayout title="About me · Edgar Delgado Vega">
   <section>
-    <h1 class="text-3xl w-full font-bold flex items-center">Who am I?</h1>
+    <TitlePage mb={SPACING_SECTIONS}>Who am I?</TitlePage>
 
-    <article class="mt-8">
-      <blockquote class={`text-neutral-content text-xs tracking-wide mb-4`}>
-        Geometry determines arithmetic.
-        <p>— M. Hindry and J. Silverman</p>
-      </blockquote>
-
+    <article>
       <p class="mb-4">
         I'm Edgar Delgado Vega, a musician from Lima, Peru, who develops{" "}
         <a class={LINKS_TO} id="projects" href={routeEnglish.projects}>
@@ -51,9 +47,11 @@ export const BULLET_SQUARE_LIST = {
       <!-- <Code code={`pip install figuratenum`} lang="shell" theme="catppuccin-mocha" /> -->
       <FigurateNumImages />
 
-      <h2 class="text-2xl my-5 font-semibold">Interests</h2>
+      <TitlePage tag="h2" size="text-2xl">
+        Interests
+      </TitlePage>
 
-      <p class="mb-4">
+      <p class="mb-5">
         I work with structures from number theory as a basis for computer-assisted
         music composition. In my early work, I was oriented toward explanatory
         theory, but I soon shifted to exploratory models, in which my interest
@@ -61,7 +59,7 @@ export const BULLET_SQUARE_LIST = {
         musical practice.
       </p>
 
-      <ul class="mb-10 flex flex-col gap-y-2">
+      <ul class={`${SPACING_SECTIONS} flex flex-col gap-y-2`}>
         <li class={BULLET_SQUARE_LIST.li}>
           <span class={BULLET_SQUARE_LIST.span}></span>
           Mathematical Music Theory
@@ -73,9 +71,11 @@ export const BULLET_SQUARE_LIST = {
         </li>
       </ul>
 
-      <h2 class="text-2xl my-5 font-semibold">Teaching Experience</h2>
+      <TitlePage tag="h2" size="text-2xl">
+        Teaching Experience
+      </TitlePage>
 
-      <p class="mb-8">
+      <p class={SPACING_SECTIONS}>
         I have teaching experience at both undergraduate and postgraduate levels,
         particularly in live coding and musicology with a technological focus. See my
         teaching{" "}
@@ -90,6 +90,11 @@ export const BULLET_SQUARE_LIST = {
         techSkills={techSkillsEnglish}
         indices={[0, 1, 2, 3]}
       />
+
+      <!-- <blockquote class={`text-neutral-content text-xs tracking-wide mb-4`}>
+        Geometry determines arithmetic.
+        <p>— M. Hindry and J. Silverman</p>
+      </blockquote> -->
       <!--
       <blockquote class={`${CARD_OP.parr}   mb-4`}>
         Code should be seen as well as heard, underlying algorithms viewed as well as

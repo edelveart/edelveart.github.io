@@ -4,19 +4,21 @@ import Errata from "@components/resources-components/Errata.astro";
 import MiscFiles from "@components/resources-components/MiscFiles.astro";
 import { SOCIAL_MEDIA } from "@ts-config-path/config";
 import CheatSheets from "@components/resources-components/CheatSheets.astro";
+import TitlePage from "@components/TitlePage.astro";
 import {
   BORDER_INFO,
   LINKS_TO,
   GET_COLORS_METADATA,
   CARD_OP,
+  SPACING_SECTIONS,
 } from "@styles/utilsCSS";
 ---
 
 <BaseLayout title="Resources · Edgar Delgado Vega">
   <article>
-    <h1 class="text-3xl w-full font-bold flex items-center">Resources</h1>
+    <TitlePage mb={SPACING_SECTIONS}>Resources</TitlePage>
 
-    <p class="my-8">
+    <p class="mb-8">
       All resources are written in <strong>LaTeX</strong> and available in{" "}
       <strong>PDF</strong> format (ES/EN). This collection features documents on
       mathematics, music, and their applications using software.

@@ -1,5 +1,8 @@
 ---
+import { SPACING_SECTIONS } from "@ts-config-path/styles/utilsCSS";
 import TimeLineElement from "./TimeLine.astro";
+import TitlePage from "@components/TitlePage.astro";
+
 export type Experience = {
   title: string;
   subtitle: string;
@@ -140,11 +143,9 @@ const filteredExperiences = indices
   : workExperiences;
 ---
 
-<div class="text-3xl w-full font-bold flex items-center my-5">
-  {lang === "es" ? "Experiencia" : "Experience"}
-</div>
+<TitlePage>{lang === "es" ? "Experiencia" : "Experience"}</TitlePage>
 
-<div class="time-line-container mb-8 grid gap-3">
+<div class={`time-line-container mb-8 grid gap-3 ${SPACING_SECTIONS}`}>
   {filteredExperiences.map((experience: Experience, index: number) => (
     <>
       <TimeLineElement

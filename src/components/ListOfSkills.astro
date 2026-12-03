@@ -20,6 +20,8 @@ type Props = {
 };
 
 import { BULLET_SQUARE_LIST } from "@ts-config-path/pages/about.astro";
+import TitlePage from "./TitlePage.astro";
+import { SPACING_SECTIONS } from "@ts-config-path/styles/utilsCSS";
 
 const { indices = [], title, techSkills = [] } = Astro.props;
 
@@ -28,9 +30,11 @@ const filteredSkills = indices
   .filter((skill) => skill !== undefined);
 ---
 
-<div class="my-10">
-  <div class="text-2xl w-full font-bold flex items-center">{title}</div>
-  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-y-0.5] pl-2 my-5">
+<section id="List Of Skills">
+  <TitlePage tag="h2" size="text-2xl">
+    {title}
+  </TitlePage>
+  <ul class={`grid grid-cols-1 sm:grid-cols-2 gap-y-0.5 pl-2 ${SPACING_SECTIONS}`}>
     {filteredSkills.map((skill) => (
       <li class={BULLET_SQUARE_LIST.li}>
         <span class={BULLET_SQUARE_LIST.span} />
@@ -39,4 +43,4 @@ const filteredSkills = indices
       </li>
     ))}
   </ul>
-</div>
+</section>
