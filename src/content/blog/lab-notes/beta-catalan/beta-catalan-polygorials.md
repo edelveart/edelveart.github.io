@@ -3,7 +3,7 @@ title: "A Catalan Beta Function from Figurate Numbers?"
 description: "I wanted to construct a Beta-like function from figurate numbers that generate the Catalan numbers through a quotient of finite products."
 heroImage: "./notebook-beta-catalan.webp"
 pubDate: "November 10 2026"
-updatedDate: "November 28 2026"
+updatedDate: "December 04 2026"
 badge: "lab notes"
 tags: ["catalan numbers", "figurate numbers", "gamma function", "beta function", "polygorials", "phase portraits"]
 ---
@@ -95,7 +95,7 @@ $$
 
 and with a bit of algebraic manipulation we arrive at the tetrahedral numbers, whose dimension is $k=3$, reflected in the superscript.
 $$
-S_3^{3}(n) = \frac{n(n+1)(n+2)}{6} = \sum_{j=1}^n S_3(j)
+S_3^{3}(n) = \frac{n(n+1)(n+2)}{6} = \sum_{j=1}^n S_3(j) .
 $$
 
 ```py
@@ -155,13 +155,13 @@ Let's get to the main course, the truncated (finite) products.
 
 ## Products of figurate numbers
 
-Just as we did with the sum, it's natural to ask: and what if we multiply? So let's do the same thing
+Just as we did with the sum, it's natural to ask: and what if we multiply? So let's do the same thing,
 $$
 \prod_{j = 1}^n j = n!
 $$
 which is the idea of the factorial, but if we want to take the factorial again
 $$
-\prod_{j=1}^n j!
+\prod_{j=1}^n j!,
 $$
 we get the **superfactorial**. This is, for me, the multiplicative mirror of the tetrahedral numbers. I realized, almost by accident, that we're iterating, and creating a dual map between the two operations on consecutive natural numbers.
 
@@ -181,7 +181,7 @@ I've taken the naturals $1,2,3, \ldots$, but it's natural to start thinking abou
 For example, with triangular numbers, the terrain expands a bit beyond the simple factorial to combinations of factorials
 
 $$
-\prod_{j=1}^n S_3(j) = \frac{n!(n+1)!}{2^n}
+\prod_{j=1}^n S_3(j) = \frac{n!(n+1)!}{2^n}.
 $$
 
 $\textit{Proof}$. I write out the product of triangular numbers, $\prod_{j=1}^{n} \frac{j(j+1)}{2}$, and directly, expanding into separate products,
@@ -254,21 +254,21 @@ So I rewrite the Catalan sequence over the complex numbers
 
 $$
 C(z)=\frac{\Gamma(2z+1)}
-{\Gamma(z+1)\Gamma(z+2)}
+{\Gamma(z+1)\Gamma(z+2)}.
 $$
 
 The upside is that we can now plug in non-integer arguments, rational ones to start. Since I also like thinking about the volume of $n$-balls, I'll begin with $\frac{1}{2}$; you'll see why I said that, and maybe it's not a good thing.
 
 $$
-C\left(\frac{1}{2}\right) = \frac{\Gamma(2)}{\Gamma(\frac{3}{2}) \Gamma(\frac{5}{2})}
+C\left(\frac{1}{2}\right) = \frac{\Gamma(2)}{\Gamma(\frac{3}{2}) \Gamma(\frac{5}{2})}.
 $$
 
 These values are already tabulated in plenty of sources, and we get
 $$
-C\left(\frac{1}{2}\right)
+ C\left(\frac{1}{2}\right)
 = \frac{1}{\frac{\sqrt{\pi}}{2}\frac{3\sqrt{\pi}}{4}}
 = \frac{1}{\frac{3\pi}{8}}
-= \frac{8}{3\pi}
+= \frac{8}{3\pi}.
 $$
 
 ### Its integral aspect
@@ -276,31 +276,31 @@ $$
 To get back to the explicit continuum, I'll write the following integral representation of the Catalan numbers (valid for $\Re(x) > -\frac{1}{2}$),
 
 $$
-C(x) = \frac{2\cdot 4^x}{\pi} \int_0^1 t^{x - \frac{1}{2}} (1-t)^{\frac{1}{2}} dt
+C(x) = \frac{2\cdot 4^x}{\pi} \int_0^1 t^{x - \frac{1}{2}} (1-t)^{\frac{1}{2}} dt .
 $$
 
 $\textit{Proof}$. I need three well-known facts. First, by Legendre's duplication formula,
 
 $$
-\Gamma(z) \Gamma\left(z + \frac{1}{2}\right) = 2^{1-2z}\sqrt{\pi} \Gamma(2z)
+\Gamma(z) \Gamma\left(z + \frac{1}{2}\right) = 2^{1-2z}\sqrt{\pi} \Gamma(2z),
 $$
 
 taking $z = x + \frac{1}{2}$, we get
 
 $$
-\Gamma (2x+1) = \frac{4^x}{\sqrt{\pi}} \Gamma(x+1)\Gamma\left(x + \frac{1}{2}\right)
+\Gamma (2x+1) = \frac{4^x}{\sqrt{\pi}} \Gamma(x+1)\Gamma\left(x + \frac{1}{2}\right).
 $$
 
 From which, partway through solving, it follows that
 
 $$
-C(x)= \frac{4^x \Gamma(x + \frac{1}{2})}{\sqrt{\pi}\Gamma(x+2)}
+C(x)= \frac{4^x \Gamma(x + \frac{1}{2})}{\sqrt{\pi}\Gamma(x+2)}.
 $$
 
 Now I also need this well-known identity for quotients of gamma functions
 
 $$
-\frac{\Gamma(a)}{\Gamma(a+b)} = \frac{1}{\Gamma(b)} \int_0^1 t^{a-1}(1-t)^{b-1} dt
+\frac{\Gamma(a)}{\Gamma(a+b)} = \frac{1}{\Gamma(b)} \int_0^1 t^{a-1}(1-t)^{b-1} dt.
 $$
 
 We know that $a = x + \frac{1}{2}$, and $b$ has to be determined by the denominator $\Gamma(x+2)$, so $a+b = x+2$, which means solving $ x + \frac{1}{2} + b = x+ 2 $, giving $b=\frac{3}{2}$.
@@ -313,7 +313,7 @@ I switched from $z$ to $x$ for the variable because I want to think of a functio
 Well, since we already have the gamma version, it's natural to say again: what if we build a Euler-type beta function for it? In other symbols, I'll write
 
 $$
-B_C(x,y)=\frac{C(x)C(y)}{C(x+y)}
+B_C(x,y)=\frac{C(x)C(y)}{C(x+y)}.
 $$
 
 The expanded result is practically direct; it's enough to substitute everything we did above.
@@ -330,7 +330,7 @@ B_C(x,y)=
     \displaystyle
     \frac{\Gamma(2(x+y)+1)}
     {\Gamma(x+y+1)\Gamma(x+y+2)}
-}
+}.
 $$
 
 With a bit of algebra and a minute of patience, I get
@@ -344,13 +344,13 @@ B_C(x,y)=
 \Gamma(x+1)\Gamma(x+2)
 \Gamma(y+1)\Gamma(y+2)
 \Gamma(2x+2y+1)
- }
+ }.
 $$
 
 It landed in my lap like a gift. Now, it has the most expected properties of such a function; for example, it's symmetric, that is, $ B_C(x,y) = B_C(y, x)$. With a nose for algebra, I also get $B_C(x, 0) = C(0) = 1$. And above all, the associativity-type identity (the same one the classical beta satisfies)
 
 $$
-B_C(x,y)B_C(x+y,z) = B_C(y,z)B_C(x, y+z)
+B_C(x,y)B_C(x+y,z) = B_C(y,z)B_C(x, y+z).
 $$
 
 By its very definition, this construction is also a multiplicative $2$-coboundary, and therefore satisfies the corresponding $2$-cocycle identity. But let's not get sidetracked.
@@ -362,7 +362,7 @@ Something I could study in the future would be the special values. For example, 
 Since we've already made the gamma function explicit, let me also recall the traditional Euler beta function
 
 $$
-B(x,y) = \int_0^1 t^{x-1}(1-t)^{y-1} dt
+B(x,y) = \int_0^1 t^{x-1}(1-t)^{y-1} dt .
 $$
 
 Now, to get an integral form for $B_C(x,y)$ it will again be somewhat tedious, but I can rewrite everything using what we did above.
@@ -373,7 +373,7 @@ B_C(x,y) = \frac{
 \left( \frac{2\cdot 4^y}{\pi} \int_0^1 s^{y - \frac{1}{2}} (1-s)^{\frac{1}{2}} ds  \right)
   } {
 \frac{2\cdot 4^{x+y}}{\pi} \int_0^1 u^{x+y - \frac{1}{2}} (1-u)^{\frac{1}{2}} du
-   }
+   }.
 $$
 
  To wrap up, we'd still need to simplify by cancelling a few terms, namely,
@@ -386,7 +386,7 @@ B_C(x,y) = \frac{2}{\pi} \frac{
 \left(  \int_0^1 s^{y - \frac{1}{2}} (1-s)^{\frac{1}{2}} ds  \right)
   } {
  \int_0^1 u^{x+y - \frac{1}{2}} (1-u)^{\frac{1}{2}} du
-   }
+   }.
 $$
 
 My idea would be to write it as a single integral rather than a quotient, but I think I'll leave that for another time.
@@ -414,15 +414,15 @@ $$
 Curiously, if we take the quotient again we arrive at $C(z)$. Nevertheless, I want to do something different with this game of identities.
 In that spirit, by the classical identity (I'll use $a,b$, but it's the same as $x,y$), $B(a,b)$, and setting $a = n+1$ and $b = n+2$, this becomes
 $$
-B(n+1, n+2) = \frac{\Gamma(n+1)\Gamma(n+2)}{\Gamma(2n+3)}
+B(n+1, n+2) = \frac{\Gamma(n+1)\Gamma(n+2)}{\Gamma(2n+3)}.
 $$
 Since we want to reach the Catalan function in terms of gamma, which was (I'll write it again)
 $$
-C_n = \frac{\Gamma(2n+1)}{\Gamma(n+1)\Gamma(n+2)}
+C_n = \frac{\Gamma(2n+1)}{\Gamma(n+1)\Gamma(n+2)}.
 $$
 If you look closely, it's quite similar but upside down. So I invert the expression we just computed to make it resemble this one
 $$
-\frac{1}{B(n+1, n+2)} = \frac{\Gamma(2n+3)}{\Gamma(n+1)\Gamma(n+2)}
+\frac{1}{B(n+1, n+2)} = \frac{\Gamma(2n+3)}{\Gamma(n+1)\Gamma(n+2)}.
 $$
 
 How do we convert it to match? Well, among the thousands of properties of gamma, there's the functional equation
@@ -439,7 +439,7 @@ $$
 
 So the Catalan numbers are
 $$
-C_n = \frac{1}{(2n+1)(2n+2)B(n+1, n+2)}
+C_n = \frac{1}{(2n+1)(2n+2)B(n+1, n+2)}.
 $$
 
 
@@ -469,7 +469,7 @@ After all these identities, and since the quotient of the products of $S_6$ over
 
 That is, if we have two figurate numbers of equal or different dimensions $k_1$ and $k_2$,
 $$
-\frac{\prod_{j=1}^n \mathfrak{f}^{k_1}(j)}{ \prod_{j=1}^n \mathfrak{f}^{k_2}(j)} = \Lambda(n)
+\frac{\prod_{j=1}^n \mathfrak{f}^{k_1}(j)}{ \prod_{j=1}^n \mathfrak{f}^{k_2}(j)} = \Lambda(n).
 $$
 
 As I wrote above, I only tested whether it depended on the limiting process and convergence while keeping the integer condition. However, in both dimensions $k=2$ and $k=3$, the ratio $\frac{S_6^k}{ S_3^k}$ converge to $4$.
