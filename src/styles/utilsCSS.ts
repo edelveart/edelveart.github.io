@@ -44,10 +44,10 @@ export const BORDER_INFO =
 const metaBase = "text-xs uppercase font-normal tracking-wide";
 export const BADGE_COLORS = {
   // MONOCHROME
-  "field notes": `${metaBase} text-accent/85`, // text-secondary/85`,
-  "lab notes": `${metaBase} text-accent/85`, // text-info/85`,
-  "sketch notes": `${metaBase} text-accent/85`, // text-accent/85`,
-  "misc notes": `${metaBase} text-accent/85`, // text-error/85`,
+  "field notes": `${metaBase} text-accent/80`, // text-secondary/85`,
+  "lab notes": `${metaBase} text-accent/80`, // text-info/85`,
+  "sketch notes": `${metaBase} text-accent/80`, // text-accent/85`,
+  "misc notes": `${metaBase} text-accent/80`, // text-error/85`,
   tags: [
     "inline-flex items-center",
     "text-sm font-normal tracking-normal",
