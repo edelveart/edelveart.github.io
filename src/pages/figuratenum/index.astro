@@ -31,7 +31,6 @@ const metadataLinks = [
 
 // DOCS
 const docs = await getCollection("figurate");
-// const sortedDocs = docs.sort((a, b) => a.data.order - b.data.order);
 const docsMap = Object.fromEntries(docs.map((d) => [d.data.title, d]));
 const OVERVIEW = docsMap["Getting Started"];
 const THEORY = docsMap["Fundamentals"];
@@ -74,18 +73,14 @@ import dayjs from "dayjs";
 import localizedFormat from "dayjs/plugin/localizedFormat";
 dayjs.extend(localizedFormat);
 const blog = await getCollection("blog");
-const blogMap = Object.fromEntries(blog.map((post) => [post.data.title, post]));
-const figurateNumTitles = [
-  "A Catalan Beta Function from Figurate Numbers?",
-  "Two Years Leading to FigurateNum v3 Visualizations in the Complex Plane",
-  "Gamma Functions for Figurate Numbers",
-  "Generators as Symbolic Exploration",
-  "My Journey with Figurate Numbers",
-];
 
-const figurateNumPosts = figurateNumTitles
-  .map((title) => blogMap[title])
-  .filter(Boolean);
+const figurateNumTags = ["figuratenum", "phase portraits"];
+const figurateNumPosts = blog
+  .filter((post) =>
+    //   post.data.lang !== "es" &&
+    post.data.tags?.some((tag) => figurateNumTags.includes(tag)),
+  )
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
 
 import { LINKS_TO, CARD_OP, BORDER_OPACITY } from "@styles/utilsCSS";
 import TitlePage from "@components/TitlePage.astro";
@@ -163,14 +158,12 @@ const CARD_BUTTONS = {
       )}
     </div>
 
-    <h2 class="mt-12 text-2xl font-semibold flex flex-row items-center gap-3">
-      <div>FigurateNum</div>
-      <span class="translate-y-0.5 font-normal text-base uppercase tracking-wide text-primary/80">
-        Notes
-      </span>
-    </h2>
+    <TitlePage tag="h2" size="text-2xl" mt="mt-10">
+      FigurateNum
+      <Fragment slot="subtitle">Selected Articles</Fragment>
+    </TitlePage>
 
-    <ul class="mt-6">
+    <ul>
       {figurateNumPosts.map((post) => (
         <li class="border-b border-base-content/10 last:border-b-0">
           <a

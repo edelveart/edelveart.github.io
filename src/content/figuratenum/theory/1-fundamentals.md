@@ -35,7 +35,7 @@ Setting $m = 3$ recovers the triangular numbers; $m = 4$ gives the squares.
 
 The idea is old enough that it has had time to prove itself useful. Diophantus studied figurate numbers in the 3rd century, and over a thousand years later Fermat conjectured that every positive integer is a sum of at most three triangular numbers, four squares, five pentagonal numbers, and so on: the **Polygonal Number Theorem**.
 
-**Gauss** proved the triangular case in July 1796, famously writing in [his mathematical diary:](https://commons.wikimedia.org/wiki/File%3AEureka_Gauss.png)
+**Carl Friedrich Gauß** proved the triangular case in July 1796, famously writing in [his mathematical diary:](https://commons.wikimedia.org/wiki/File%3AEureka_Gauss.png)
 $$
 \textit{EYPHKA! } \quad \text{num} = \Delta + \Delta + \Delta
 $$
