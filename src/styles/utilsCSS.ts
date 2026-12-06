@@ -16,7 +16,7 @@ export const LINKS_TO =
   "text-primary underline underline-offset-[3px] decoration-primary/60 hover:decoration-primary hover:decoration-[1.5px]  transition-[color,text-decoration-color,text-decoration-thickness] duration-150 ease-in-out focus-visible:decoration-primary";
 
 export const LINKS_TO_NO_UNDERLINE =
-  "text-primary underline underline-offset-[3px] decoration-[1px] decoration-transparent hover:decoration-primary focus-visible:decoration-primary transition-colors duration-150 ease-in-out";
+  "text-primary/90 underline underline-offset-[3px] decoration-[1px] decoration-transparent hover:decoration-primary focus-visible:decoration-primary transition-colors duration-150 ease-in-out";
 
 // CARD-ARCTIONS BORDER
 export const BASE_BORDER = `border border-base-content/12 ${rounded}`;
@@ -62,7 +62,7 @@ export const BADGE_COLORS = {
   ].join(" "),
   gapTags: "flex flex-wrap items-center gap-x-4 sm:gap-x-3 gap-y-2 sm:gap-y-1",
   warning: `${metaBase} text-accent/85`,
-  cardsImg: `${metaBase} text-primary/85`,
+  cardsImg: `${metaBase} text-primary/90`,
   NO_LISTED: `${metaBase} text-neutral-content/85`,
   socialLinks: [
     "inline-flex items-center",
