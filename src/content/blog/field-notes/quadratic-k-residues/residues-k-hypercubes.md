@@ -3,7 +3,7 @@ title: "Grupos abstractos de residuos k-hipercúbicos"
 description: "Repaso, bajo mi punto de vista, sobre los números figurados hipercúbicos, la teoría de grupos y los residuos de potencias de exponente k módulo un primo. Tablas para el que quiera comparar, corolarios para saber cuándo aplicar y, por cierto, la función totiente de Euler."
 pubDate: "November 27 2026"
 heroImage: "./residues-k-hypercubes.svg"
-updatedDate: "November 29 2026"
+updatedDate: "December 06 2026"
 badge: "field notes"
 lang: "es"
 tags: ["figurate numbers", "number theory", "figuratenum", "algebraic number theory"]
@@ -19,12 +19,12 @@ pip install figuratenum[figurate-viz]
 
 La teoría matemática es conocida ya, pero le aporto esta **reinterpretación casi trivial**. Para especificarte, diré cosas sobre **teoría de grupos** (simétricos, alternantes, grupos multiplicativos de cuerpos finitos) con unos cuantos corolarios sobre isomorfismos y tablas para comparar.
 
-También llevo mucho tiempo pensando en este tipo de cuestión, que tiene que ver con lo multiplicativo, noción que he estado viendo constantemente incluso en objetos geométricos como la hipérbola, o analíticos, como la función Gamma $\Gamma$.
+También llevo mucho tiempo pensando en este tipo de cuestión, que tiene que ver con lo multiplicativo, noción que he estado viendo constantemente incluso en objetos geométricos como la hipérbola, o analíticos, como la función gamma que aparece en el libro de [Artin](https://ncatlab.org/nlab/files/Artin-TheGammaFunction.pdf).
 
 ## Sobre los números figurados
 
 En más notas he ido puliendo mi definición de número figurado, por ejemplo en esta [nota sobre series de Dirichlet generalizadas](https://edelveart.github.io/blog/dirichlet-series-of-figurate-numbers-and-riemann-zeta-functions/) con $\lambda(n) = \int_{1}^{n} \frac{1}{u}du$.
-El espacio $\mathbb{D}_{\mathrm{log}}$ que contiene expresiones  $\sum_{n\ge 1}\mathfrak{f}(n) n^{-s}$ es, bajo el sol estival, el $\mathbb{Q}$-espacio vectorial generado por las funciones zeta desplazadas $\zeta(s-j)$; es decir, cada elemento es una combinación lineal finita de ellas con coeficientes en $\mathbb{Q}$.
+El espacio $\mathbb{D}_{\mathrm{log}}$ que contiene expresiones  $\sum_{n\ge 1}\mathfrak{f}(n) n^{-s}$ es, bajo el sol estival, el $\mathbb{Q}$-espacio vectorial generado por las funciones zeta desplazadas $\zeta(s-j)$; es decir, cada elemento es una combinación lineal finita de ellas con coeficientes racionales $\frac{p}{q}$.
 
 Retomo lo expuesto, los números figurados son polinomios $\mathfrak{f} \in \mathbb{Q}[X]$ de grado $k \ge 2$. Los que llamo clásicos, los que toman $\mathfrak{f}: \mathbb{N} \rightarrow \mathbb{N}$, tienen una interpretación geométrica de puntos.
 Una primera propiedad que considero interesante en todos ellos, es que forman sucesiones estrictamente crecientes (generalizados no tienen porqué satisfacer esto), y les puedo asociar la sucesión unilateral

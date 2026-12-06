@@ -11,9 +11,11 @@ tags: ["math games", "recreational mathematics", "figurate numbers", "elliptic c
 
 > A mí nunca me gustaron ni me interesaron las matemáticas en la escuela más que cualquier otro curso, **salvo una única idea y el juego que me inventé**.
 
-La frase de arriba es un resumen personal de las matemáticas que vi en el colegio. Esta nota va para algunos amigos que me han preguntado por qué me gustan los números y las matemáticas, si son tan difíciles o, incluso, terribles, en el buen sentido de no saber qué hacer frente a un trinomio cuadrado perfecto. Pues voy a contar un posible porqué desarrollo [bibliotecas de software](https://edelveart.github.io/projects/) que hacen matemáticas para la música y el live coding.
+La frase de arriba es un resumen personal de las matemáticas que vi en el colegio. Esta nota va para algunos amigos que me han preguntado por qué me gustan los números y las matemáticas, si son tan difíciles o, incluso, terribles, en el buen sentido de no saber qué hacer frente a un trinomio cuadrado perfecto.
 
-Estás cordialmente invitado a lo que fue mi fiesta de promoción de primaria. Debo aclarar que no hablaré de álgebra ni de cosas difíciles, así que puedes entender esta nota sabiendo solo la matemática de escuela primaria (salvo en la última sección, donde me permito un par de palabras quizás más propias de la adultez).
+Pues voy a contar un posible porqué desarrollo [bibliotecas de software](https://edelveart.github.io/projects/) que hacen matemáticas para la música y el live coding. Estás cordialmente invitado a lo que fue mi fiesta de promoción de primaria.
+
+Debo aclarar que no hablaré de álgebra ni de cosas difíciles, así que puedes entender esta nota sabiendo solo la matemática de escuela primaria (salvo en la última sección, donde me permito un par de palabras quizás más propias de la adultez).
 
 Axioma primero a considerar:
 
@@ -28,7 +30,9 @@ Axioma primero a considerar:
 
 ## El aburrimiento
 
-Recuerdo que, de niño, **nunca estuve especialmente interesado en las matemáticas**. En la escuela pública de mi país, Perú, la recuerdo como cualquier otra asignatura, como ciencias, donde tenías que armar tu maqueta de la célula, o como lenguaje, donde tenías que identificar el objeto indirecto de una oración. En aquellos años, la mayor parte de mi tiempo fuera de la escuela, además de hacer música y danzar, **solía pasarla leyendo** mi Atlas de Geografía e Historia y varios libros de ciencia que me regalaron por Navidad.
+Recuerdo que, de niño, **nunca estuve especialmente interesado en las matemáticas**. En la escuela pública de mi país, Perú, la recuerdo como cualquier otra asignatura, como ciencias, donde tenías que armar tu maqueta de la célula, o como lenguaje, donde tenías que identificar el objeto indirecto de una oración.
+
+En aquellos años, la mayor parte de mi tiempo fuera de la escuela, además de hacer música y danzar, **solía pasarla leyendo** mi Atlas de Geografía e Historia y varios libros de ciencia que me regalaron por Navidad.
 
 En el colegio, recuerdo con claridad que había que resolver sumas y aprender a llevar el $1$, en adiciones como esta
 
@@ -41,7 +45,7 @@ $$
 \end{array}
 $$
 
-Luego subieron a tres cifras, y así también con la multiplicación $\times$ y la división $\div$. Una vez que conocí el algoritmo, me pareció bastante trillado repetirlo constantemente.
+Luego subieron a tres cifras, y así también con la multiplicación $\times$ y la división con el símbolo $\div$. Una vez que conocí el algoritmo, me pareció bastante trillado repetirlo constantemente.
 
 En los exámenes solía ser medianamente preciso y, a veces, muy bueno. Entendía el algoritmo aritmético, pero muchas de las tareas parecidas a estas sumas que me dejaban simplemente no las hacía. Solo prestaba atención durante el horario de clase y esa era toda la matemática que conservaba conmigo. La mayor parte de las tareas las hacía en el aula.
 
@@ -56,6 +60,7 @@ Por supuesto, pensaba en otras variables que el problema no contemplaba y que ta
 ## Segundo de primaria y las figuras
 
 Bueno, ahora sí viene la parte innata, y va justo a **contracorriente** de eso que se dice de que las **matemáticas para la vida diaria** son las que más pueden interesar y motivar a aprenderlas.
+
 En ese entonces, como niño, las matemáticas, al igual que las otras asignaturas y sus temarios, eran simplemente focos de **averiguación posterior en libros** o **atención exclusiva durante el horario del colegio**, más allá de que fueran útiles o de que pudiera imaginarlas representando alguna actividad de la vida cotidiana.
 
 > Tampoco encontré interesantes los problemas sobre tiempo y distancias entre ciudades cuando se viaja en un vehículo.
