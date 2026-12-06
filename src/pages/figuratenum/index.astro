@@ -167,8 +167,10 @@ const CARD_BUTTONS = {
       {figurateNumPosts.map((post) => (
         <li class="border-b border-base-content/10 last:border-b-0">
           <a
-            href={`/blog/${createSlug(post.data.title, post.id)}/`}
+            href={`/${post.data.lang === "es" ? "es/" : ""}blog/${createSlug(post.data.title, post.id)}/`}
             class="group flex items-center justify-between gap-4 py-1.5"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <div class="min-w-0 flex-1">
               <span
