@@ -27,14 +27,14 @@ import "katex/dist/katex.min.css";
 <!doctype html>
 <html lang="es" data-theme="macchiato">
   <head>
-    <Font cssVariable="--font-dm-sans" preload />
-    <Font cssVariable="--font-geist-mono" />
     <BaseHead
       title={title}
       description={description}
       image={image}
       ogType={ogType}
     />
+    <Font cssVariable="--font-dm-sans" preload />
+    <Font cssVariable="--font-geist-mono" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     {TRANSITION_API && <ClientRouter />}
     <link
