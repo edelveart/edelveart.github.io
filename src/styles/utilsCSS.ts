@@ -13,9 +13,10 @@ export const BLOG_WEIGHT_FONTS = {
 
 // Links in .astro
 export const LINKS_TO =
-  "text-primary/90 underline underline-offset-[0.18em] decoration hover:decoration-[1.5px] hover:text-primary transition-[color,text-underline-offset,text-decoration-thickness] duration-150 ease-in-out";
+  "text-primary underline underline-offset-[3px] decoration-primary/60 hover:decoration-primary hover:decoration-[1.5px]  transition-[color,text-decoration-color,text-decoration-thickness] duration-150 ease-in-out focus-visible:decoration-primary";
+
 export const LINKS_TO_NO_UNDERLINE =
-  "text-primary/90 hover:text-primary transition-[color] duration-150 ease-in-out";
+  "text-primary underline underline-offset-[3px] decoration-[1px] decoration-transparent hover:decoration-primary focus-visible:decoration-primary transition-colors duration-150 ease-in-out";
 
 // CARD-ARCTIONS BORDER
 export const BASE_BORDER = `border border-base-content/12 ${rounded}`;
@@ -55,9 +56,9 @@ export const BADGE_COLORS = {
     "inline-flex items-center",
     "text-sm font-normal tracking-normal",
     `${secondaryBaseContent}`,
-    "underline decoration-base-content/25 underline-offset-3",
+    "underline decoration-base-content/60 underline-offset-3",
     "transition-colors duration-150 ease-in-out",
-    "hover:text-primary hover:decoration-primary",
+    "hover:text-primary hover:decoration-primary hover:decoration-[1.5px]",
   ].join(" "),
   gapTags: "flex flex-wrap items-center gap-x-4 sm:gap-x-3 gap-y-2 sm:gap-y-1",
   warning: `${metaBase} text-accent/85`,
@@ -67,9 +68,9 @@ export const BADGE_COLORS = {
     "inline-flex items-center",
     "text-sm font-[500]",
     `${secondaryBaseContent}`,
-    "no-underline",
-    "transition-colors duration-150 ease-in-out",
-    "hover:text-primary hover:underline underline-offset-[0.18em]",
+    "underline underline-offset-3 decoration-[1px] decoration-transparent",
+    "transition-colors duration-200 ease-in-out",
+    "hover:text-primary hover:decoration-primary focus-visible:text-primary focus-visible:decoration-primary",
   ].join(" "),
 } as const;
 

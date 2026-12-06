@@ -144,14 +144,17 @@ pre button.my-copy-button {
 .prose :not(div) > a {
   font-weight: 400;
   color: rgb(from var(--color-primary) r g b / 0.9);
-  text-underline-offset: 0.18em;
+  text-underline-offset: 3px;
+  text-decoration-color: rgb(from var(--color-primary) r g b / 0.6);
   transition:
-    color 200ms ease,
-    text-decoration-thickness 150ms ease;
+    color 150ms ease-in-out,
+    text-decoration-color 150ms ease-in-out,
+    text-decoration-thickness 150ms ease-in-out;
 }
 
 .prose :not(div) > a:hover {
-  color: rgb(from var(--color-primary) r g b / 1);
+  color: rgb(from var(--color-primary) r g b / 0.90);
+  text-decoration-color: rgb(from var(--color-primary) r g b / 1);
   text-decoration-thickness: 1.5px;
 }
 
