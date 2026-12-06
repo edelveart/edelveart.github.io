@@ -6,7 +6,7 @@ export default createCatppuccinPlugin(
     primary: "lavender", // primary: default = mauve
     secondary: "teal",
     info: "flamingo", //  info: default = sky, optional good is teal
-    accent: "pink",
+    accent: "flamingo", // pink
     // "accent-content": "sapphire",
     "base-content": "text",
     "secondary-content": "subtext1",

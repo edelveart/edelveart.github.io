@@ -42,10 +42,15 @@ export const BORDER_INFO =
 // BADGES AND METADATA
 const metaBase = "text-xs uppercase font-normal tracking-wide";
 export const BADGE_COLORS = {
-  "field notes": `${metaBase} text-secondary/85`,
-  "lab notes": `${metaBase} text-info/85`,
+  //   "field notes": `${metaBase} text-secondary/85`,
+  //   "lab notes": `${metaBase} text-info/85`,
+  //   "sketch notes": `${metaBase} text-accent/85`,
+  //   "misc notes": `${metaBase} text-error/85`,
+  // MONOCHROME
+  "field notes": `${metaBase} text-accent/85`,
+  "lab notes": `${metaBase} text-accent/85`,
   "sketch notes": `${metaBase} text-accent/85`,
-  "misc notes": `${metaBase} text-error/85`,
+  "misc notes": `${metaBase} text-accent/85`,
   tags: [
     "inline-flex items-center",
     "text-sm font-normal tracking-normal",
@@ -55,7 +60,7 @@ export const BADGE_COLORS = {
     "hover:text-primary hover:decoration-primary",
   ].join(" "),
   gapTags: "flex flex-wrap items-center gap-x-4 sm:gap-x-3 gap-y-2 sm:gap-y-1",
-  warning: `${metaBase} text-warning/85`,
+  warning: `${metaBase} text-accent/85`,
   cardsImg: `${metaBase} text-primary/85`,
   NO_LISTED: `${metaBase} text-neutral-content/85`,
   socialLinks: [
