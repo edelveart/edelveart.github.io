@@ -43,15 +43,11 @@ export const BORDER_INFO =
 // BADGES AND METADATA
 const metaBase = "text-xs uppercase font-normal tracking-wide";
 export const BADGE_COLORS = {
-  //   "field notes": `${metaBase} text-secondary/85`,
-  //   "lab notes": `${metaBase} text-info/85`,
-  //   "sketch notes": `${metaBase} text-accent/85`,
-  //   "misc notes": `${metaBase} text-error/85`,
   // MONOCHROME
-  "field notes": `${metaBase} text-accent/85`,
-  "lab notes": `${metaBase} text-accent/85`,
-  "sketch notes": `${metaBase} text-accent/85`,
-  "misc notes": `${metaBase} text-accent/85`,
+  "field notes": `${metaBase} text-accent/85`, // text-secondary/85`,
+  "lab notes": `${metaBase} text-accent/85`, // text-info/85`,
+  "sketch notes": `${metaBase} text-accent/85`, // text-accent/85`,
+  "misc notes": `${metaBase} text-accent/85`, // text-error/85`,
   tags: [
     "inline-flex items-center",
     "text-sm font-normal tracking-normal",
@@ -85,11 +81,13 @@ export const NAV_LINKS_PAGES = {
   aLink: `group flex w-full min-h-14 items-center gap-1.5 ${rounded} px-1 py-2 no-underline`,
   prevLeft: "justify-start",
   nextRight: "justify-end",
-  prevNext: "text-sm uppercase tracking-wide text-base-content/75 font-light",
+  prevNext: "text-sm uppercase tracking-wide text-base-content/75 font-normal",
   pageTitle:
-    "text-base line-clamp-2 group-hover:text-primary group-hover:underline underline-offset-[0.18em] group-hover:decoration-[1.5px] font-normal transition-[color,text-underline-offset,text-decoration-thickness] duration-150 ease-in-out",
-  arrowSpan: "transition-colors duration-150 ease-in-out group-hover:text-primary",
+    "text-base line-clamp-2 font-normal underline underline-offset-[0.18em] decoration-[1.5px] decoration-transparent group-hover:text-primary group-hover:decoration-primary group-focus-visible:text-primary group-focus-visible:decoration-primary transition-[color,text-decoration-color] duration-150 ease-in-out",
+  arrowSpan:
+    "transition-colors duration-150 ease-in-out group-hover:text-primary group-focus-visible:text-primary",
 };
+
 export const SPACES_BETWEEN_CARDS = {
   GAP: "gap-x-5 gap-y-4 sm:gap-y-5",
   PADDING: "p-4",
