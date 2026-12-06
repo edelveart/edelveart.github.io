@@ -97,7 +97,7 @@ const { Content, headings } = await render(entry);
   <div class={`w-full ${MAX_W_CONTENT}`}>
     <div class="not-prose mt-2 mb-5">
       <div class={BADGE_COLORS.gapTags}>
-        <span class={`mr-1 ${CARD_OP.muteData}`}>TEMAS</span>
+        <span class={CARD_OP.muteData}>Temas</span>
 
         {post.tags?.map((tag, i) => (
           <a href={`/es/blog/tag/${tag}/`} class={GET_COLORS_METADATA("tags")}>

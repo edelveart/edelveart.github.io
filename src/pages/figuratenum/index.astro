@@ -80,7 +80,8 @@ const figurateNumPosts = blog
     //   post.data.lang !== "es" &&
     post.data.tags?.some((tag) => figurateNumTags.includes(tag)),
   )
-  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime())
+  .slice(0, 4);
 
 import { LINKS_TO, CARD_OP, BORDER_OPACITY } from "@styles/utilsCSS";
 import TitlePage from "@components/TitlePage.astro";

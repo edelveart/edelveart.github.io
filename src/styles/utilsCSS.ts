@@ -81,7 +81,7 @@ export const NAV_LINKS_PAGES = {
   aLink: `group flex w-full min-h-14 items-center gap-1.5 ${rounded} px-1 py-2 no-underline`,
   prevLeft: "justify-start",
   nextRight: "justify-end",
-  prevNext: "text-sm uppercase tracking-wide text-base-content/75 font-normal",
+  prevNext: "text-xs uppercase tracking-wide text-neutral-content font-normal", // sm
   pageTitle:
     "text-base line-clamp-2 font-normal underline underline-offset-[0.18em] decoration-[1.5px] decoration-transparent group-hover:text-primary group-hover:decoration-primary group-focus-visible:text-primary group-focus-visible:decoration-primary transition-[color,text-decoration-color] duration-150 ease-in-out",
   arrowSpan:
