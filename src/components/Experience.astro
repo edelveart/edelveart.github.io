@@ -143,7 +143,7 @@ const filteredExperiences = indices
   : workExperiences;
 ---
 
-<TitlePage>{lang === "es" ? "Experiencia" : "Experience"}</TitlePage>
+<TitlePage tag="h2">{lang === "es" ? "Experiencia" : "Experience"}</TitlePage>
 
 <div class={`time-line-container mb-8 grid gap-3 ${SPACING_SECTIONS}`}>
   {filteredExperiences.map((experience: Experience, index: number) => (
