@@ -5,7 +5,7 @@ pubDate: "November 03 2026"
 heroImage: "./ell-trun-tetra-notebook.webp"
 badge: "lab notes"
 lang: "es"
-updatedDate: "November 4 2026"
+updatedDate: "December 10 2026"
 tags: [ "elliptic curves", "figurate numbers", "diophantine equations", "truncated tetrahedron", "sagemath", "number theory"]
 ---
 
@@ -104,7 +104,7 @@ Coloqué también el **modelo mínimo** para asegurarme de que **no existe** un 
 
 ## El grupo de Mordell-Weil de los tetraédricos truncados
 
-Es la hora de calcular el grupo de Mordell-Weil y, por supuesto, los puntos enteros. Le agrego un poco de verificación a las cosas, aunque podría hacerse sin ello. Escribí también una especie de $\mathbb{QQ}$ debido a la sintaxis, nada cambia si no lo coloco, pero es para mantenerme en mente con los racionales.
+Es la hora de calcular el grupo de Mordell-Weil y, por supuesto, los puntos enteros. Le agrego un poco de verificación a las cosas, aunque podría hacerse sin ello. Escribí también una especie de `QQ` debido a la sintaxis, nada cambia si no lo coloco, pero es para mantenerme en mente con los racionales.
 
 ```py
 E = EllipticCurve(QQ, [-468, 132192])
@@ -171,7 +171,7 @@ E'(Z) =  [(-54 : 0 : 1), (-51 : -153 : 1), (-51 : 153 : 1), (-44 : -260 : 1), (-
 ```
 
 Perfecto, pero como en las notas anteriores, la función afín me aseguró que los puntos con coordenadas enteras se enviarán de $E$ hacia $E'$; en esta última curva transformada puede haber más, que aunque enteros, en el retorno a casa, quizás no vuelvan como enteros.
-Por lo que, aplicamos el filtro modular $ X \equiv 54 \pmod{138}$ y para la segunda coordenada, $Y \equiv 0 \pmod{828}$.
+Por lo que, aplicamos el filtro modular $ X \equiv 84 \pmod{138}$ y para la segunda coordenada, $Y \equiv 0 \pmod{828}$.
 
 Aunque un poco repetitivo, vuelvo a escribir prácticamente todo con los filtros mediante el operador `%`,  para que sea sencillo recordar.
 
