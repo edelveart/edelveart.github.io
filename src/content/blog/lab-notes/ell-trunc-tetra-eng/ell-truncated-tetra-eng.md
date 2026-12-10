@@ -14,9 +14,9 @@ $$
 E_{TS_3^3}: y^2 = \frac{x(23x^2-27x+10)}{6}.
 $$
 
-> To read this note the natural way, consult you must the [common preliminary note](https://edelveart.github.io/es/blog/divagaciones-diofanticas-entre-numeros-figurados-y-curvas-elipticas/). That's where the origin of these ramblings lies, and also in the five previous notes. The star book: [*Figurate Numbers* (2012)](https://www.worldscientific.com/worldscibooks/10.1142/8188)
+> To read this note the natural way, consult you must the [common preliminary note](https://edelveart.github.io/blog/diophantine-ramblings-on-centered-spatial-figurate-numbers-and-elliptic-curves/). That's where the origin of these ramblings lies, and also in the five previous notes. The star book: [*Figurate Numbers* (2012)](https://www.worldscientific.com/worldscibooks/10.1142/8188)
 >
-> To compute the sequences in the code snippets throughout my notes, use my library [`figuratenum` on PyPI](https://pypi.org/project/figuratenum/)
+> To compute the sequences in the code snippets throughout my notes, use my library [FigurateNum on PyPI](https://pypi.org/project/figuratenum/)
 
 Before we begin, you should know that I'll be considerably more succinct in my explanations, both to avoid redundancy with what we've already seen and for no good reason other than being in a hurry.
 
