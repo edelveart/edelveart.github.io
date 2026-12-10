@@ -28,7 +28,7 @@ const blogSchema = ({ image }: SchemaContext) =>
       .optional(),
   });
 
-const FigurateSchema = z.object({
+const figurateSchema = z.object({
   title: z.string(),
   description: z.string(),
   order: z.number(),
@@ -59,7 +59,7 @@ const FigurateSchema = z.object({
 
 // export type BlogSchema = z.infer<typeof blogSchema>;
 export type BlogSchema = z.infer<ReturnType<typeof blogSchema>>;
-const blogCollection = defineCollection({
+const blog = defineCollection({
   loader: glob({
     pattern: "**/*.md",
     base: "./src/content/blog",
@@ -68,18 +68,23 @@ const blogCollection = defineCollection({
   schema: blogSchema,
 });
 
-export type FigurateSchema = z.infer<typeof FigurateSchema>;
-const figurateCollection = defineCollection({
+export type FigurateSchema = z.infer<typeof figurateSchema>;
+const figurate = defineCollection({
   loader: glob({
     pattern: "**/*.md",
     base: "./src/content/figuratenum",
     deferRender: true,
   }),
-  schema: FigurateSchema,
+  schema: figurateSchema,
 });
 
+export const collections = {
+  blog,
+  figurate,
+};
+
 // export type StoreSchema = z.infer<typeof storeSchema>;
-// const storeCollection = defineCollection({
+// const store = defineCollection({
 //   loader: glob({
 //     pattern: "**/*.md",
 //     base: "./src/content/store",
@@ -87,9 +92,3 @@ const figurateCollection = defineCollection({
 //   }),
 //   schema: storeSchema,
 // });
-
-export const collections = {
-  blog: blogCollection,
-  figurate: figurateCollection,
-  //   store: storeCollection,
-};
