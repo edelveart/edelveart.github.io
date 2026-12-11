@@ -74,7 +74,7 @@ import localizedFormat from "dayjs/plugin/localizedFormat";
 dayjs.extend(localizedFormat);
 const blog = await getCollection("blog");
 
-const figurateNumTags = ["figuratenum", "phase portraits"];
+const figurateNumTags = ["figuratenum", "phase portraits", "figurate numbers"];
 const figurateNumPosts = blog
   .filter((post) =>
     //   post.data.lang !== "es" &&
