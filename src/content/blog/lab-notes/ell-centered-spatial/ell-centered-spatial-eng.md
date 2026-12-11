@@ -444,7 +444,7 @@ Which means there are also three figurate numbers in total that satisfy the Diop
 
 > $\textbf{Proposition}$. The only numbers that are simultaneously centered octahedral numbers $\bar{O}(w)$ and perfect squares $S_4(v)$ are $1$, $25$, and $804609$.
 
-The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
+$\textbf{Proof}$. The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## A Sporadic Closure
 
