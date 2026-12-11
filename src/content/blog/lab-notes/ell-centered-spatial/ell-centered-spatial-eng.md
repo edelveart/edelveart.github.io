@@ -70,6 +70,10 @@ E'_{\bar{C}}:  Y^2 = X^3 + 3X,
 $$
 with Mordell-Weil group over the rationals isomorphic to $ \mathbb{Z} \oplus \mathbb{Z}/{2}\mathbb{Z}$ and discriminant $\Delta_E = -1728$.
 
+> A quick but important remark, good for every curve in this note: since every entry of $A_{\bar{C}}$, and of every matrix $A$ we use from here on, is an integer, each of these changes of variables is enough, though not necessary, to guarantee that no integral point gets lost along the way, that is, every integral point of the original curve lands on an integral point of the transformed one.
+>
+> Each matrix is also invertible over $\mathbb{Q}$, so $T$ is a bijection between the rational points of both curves; a point of $E'(\mathbb{Z})$ pulls back to an integral point of $E$ exactly when it satisfies the congruence condition we use below as a modular filter. Together, these two facts are what let the exhaustive list of $E'(\mathbb{Z})$ stand in, every time, for the exhaustive list of $E(\mathbb{Z})$.
+
 ![Elliptic curve associated with centered cubic numbers](ell-centered-cubic-and-dodecahedral.webp)
 
 From the record at [LMFDB label 288.a2 | Cremona label 288a1](https://www.lmfdb.org/EllipticCurve/Q/288/a/2) we then extract the integral points
@@ -93,7 +97,7 @@ $$
 
 > $\textbf{Proposition}$. The only numbers that are simultaneously centered cube numbers $\bar{C}(w)$ and perfect squares $S_4(v)$ are $1$ and $9$.
 
-This follows from Siegel's theorem and from LMFDB. $\square$
+This follows from Siegel's theorem, from the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and from the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## Two Squared in the Elliptic Curve of the Rhombic Dodecahedral Numbers
 
@@ -139,7 +143,7 @@ $$
 
 > $\textbf{Proposition}$. $1$ is the only number that is simultaneously a rhombic dodecahedral number $RD(w)$ and a perfect square $S_4(v)$.
 
-The proof rests on the finiteness guaranteed by Siegel's theorem and on LMFDB. $\square$
+The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## The Elliptic Curve of the Hauy Rhombic Dodecahedral Numbers
 
@@ -188,7 +192,7 @@ $$
 
 > $\textbf{Proposition}$. $1$ is the only number that is simultaneously a *Hauy rhombic dodecahedral number* $RD_H(w)$ and a perfect square $S_4(v)$.
 
-The proof rests on the finiteness guaranteed by Siegel's theorem and on LMFDB. $\square$
+The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## We Repeat an Elliptic Curve for the Centered Dodecahedral Numbers
 
@@ -249,7 +253,7 @@ $$
 
 > $\textbf{Proposition}$. $1$ is the only number that is simultaneously a centered dodecahedral number $\bar{D}(w)$ and a perfect square $S_4(v)$.
 
-The proof rests on the finiteness guaranteed by Siegel's theorem and on LMFDB. $\square$
+The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## Here Comes the Elliptic Curve of the Centered Icosahedral Numbers
 
@@ -308,7 +312,7 @@ $$
 
 > $\textbf{Proposition}$. $1$ is the only number that is simultaneously a centered icosahedral number $\bar{I}(w)$ and a perfect square $S_4(v)$.
 
-The proof rests on the finiteness guaranteed by Siegel's theorem and on LMFDB. $\square$
+The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## Anomalous Cases
 
@@ -376,7 +380,7 @@ That's **six points** in total, that is, three figurate numbers satisfying the s
 
 > $\textbf{Proposition}$. The only numbers that are simultaneously centered tetrahedral numbers $\bar{S}_3^3(w)$ and perfect squares $S_4(v)$ are $1$, $121$, and $3025$.
 
-The proof rests on the finiteness guaranteed by Siegel's theorem and on LMFDB. $\square$
+The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## Pi Radians in the Elliptic Curve of the Centered Octahedral Numbers
 
@@ -411,8 +415,8 @@ $$
 E'_{\bar{O}}: Y^2  = X^3 + 180X.
 $$
 
-
 ![Elliptic curve associated with centered octahedral numbers](ell-centered-octahedral.webp)
+
 The record in the database for all these notes points to [LMFDB label 7200.y2 |Cremona label 7200q2](https://www.lmfdb.org/EllipticCurve/Q/7200/y/2). In particular, its Mordell-Weil group has rank $1$ in the free part and a cyclic subgroup, Mazur-style, in the simplest form
 $$
 E'_{\bar{O}}(\mathbb{Q}) \cong \mathbb{Z} \oplus \mathbb{Z}/{2}\mathbb{Z}
@@ -440,7 +444,7 @@ Which means there are also three figurate numbers in total that satisfy the Diop
 
 > $\textbf{Proposition}$. The only numbers that are simultaneously centered octahedral numbers $\bar{O}(w)$ and perfect squares $S_4(v)$ are $1$, $25$, and $804609$.
 
-The proof rests on the finiteness guaranteed by Siegel's theorem and on LMFDB. $\square$
+The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## A Sporadic Closure
 
@@ -458,8 +462,8 @@ But if we consider that $T$ moves between moduli spaces over rings where congrue
 
 That's it for this dotted-note afternoon. How long does an afternoon last if I add a dot to it?
 
-
 <p class="text-xs">
   Translation from the original in Spanish (<a href="https://edelveart.github.io/es/blog/divagaciones-diofanticas-entre-numeros-figurados-centrados-espaciales-y-curvas-elipticas/">original</a>).
 </p>
+
 

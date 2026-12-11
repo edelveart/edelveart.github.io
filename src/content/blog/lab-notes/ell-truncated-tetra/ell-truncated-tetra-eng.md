@@ -48,6 +48,10 @@ $$
 E'_{TS_3^3}: Y^2 = X^3 - 468X + 132192.
 $$
 
+> A quick but important remark: since every entry of $A_{TS_3^3}$ is an integer, this change of variables is enough, though not necessary, to guarantee that it never loses an integral point along the way, that is, every integral point of $E_{TS_3^3}$ lands on an integral point of $E'_{TS_3^3}$.
+>
+> The matrix is also invertible over $\mathbb{Q}$, so $T$ is a bijection between the rational points of both curves; a point of $E'_{TS_3^3}(\mathbb{Z})$ pulls back to an integral point of $E_{TS_3^3}$ exactly when it satisfies the congruence condition we'll use below as a modular filter. Together, these two facts are what let the exhaustive list of $E'_{TS_3^3}(\mathbb{Z})$ stand in for the exhaustive list of $E_{TS_3^3}(\mathbb{Z})$.
+
 I'll go look it up right away in **LMFDB**, but this disheartening notice shows up straightaway
 
 ![Elliptic curve not found in LMFDB](ell-not-lmfdb.webp)
@@ -60,9 +64,9 @@ But first, the graph, which also shows that the discriminant is nonzero, tells u
 
 ## The Truncated Tetrahedrals with SageMath
 
-To solve for the unknown of not having a web page link to look at the curve's arithmetic details, it will be enough to run a few snippets inside a cell
+To solve the unknown of not having a web page link to look up the curve's arithmetic details, it will be enough to run a few snippets inside a
 
-- [`sagecell` on SageMath.org](https://sagecell.sagemath.org/)
+- [`sagecell` on SageMath.org](https://sagecell.sagemath.org/).
 
 The way SageMath operates is very intuitive, with **highly semantic method names** too.
 I did a good part of the computational checks and `tests` for my other library on modular forms and elliptic curves, for algorithmically generating music in Sonic Pi, using SageMath (see [modular_forms on RubyGems](https://rubygems.org/gems/modular_forms)).
@@ -233,7 +237,7 @@ Since we already have the points listed, I square the $y$-coordinate, and we now
 > $\textbf{Proposition}$. The only numbers that are simultaneously truncated tetrahedral numbers $TS_3^3(w)$ and perfect squares $S_4(v)$ are $1$, $16$, $676$, and $28900$.
 >
 
-The proof follows from the finiteness of integral points guaranteed by Siegel's theorem, together with the exhaustive, certified list that SageMath computes via `integral_points`. $\square$
+$\textbf{Proof}$. The proof follows from Siegel's theorem, from the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and from the exhaustive, certified list of $E'(\mathbb{Z})$ that SageMath computes via `integral_points`; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## Diophantine Boarding Pass
 
