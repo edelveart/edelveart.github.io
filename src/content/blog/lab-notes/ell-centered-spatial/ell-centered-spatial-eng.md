@@ -143,7 +143,7 @@ $$
 
 > $\textbf{Proposition}$. $1$ is the only number that is simultaneously a rhombic dodecahedral number $RD(w)$ and a perfect square $S_4(v)$.
 
-The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
+$\textbf{Proof}$. The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## The Elliptic Curve of the Hauy Rhombic Dodecahedral Numbers
 
@@ -192,7 +192,7 @@ $$
 
 > $\textbf{Proposition}$. $1$ is the only number that is simultaneously a *Hauy rhombic dodecahedral number* $RD_H(w)$ and a perfect square $S_4(v)$.
 
-The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
+$\textbf{Proof}$. The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## We Repeat an Elliptic Curve for the Centered Dodecahedral Numbers
 
@@ -253,7 +253,7 @@ $$
 
 > $\textbf{Proposition}$. $1$ is the only number that is simultaneously a centered dodecahedral number $\bar{D}(w)$ and a perfect square $S_4(v)$.
 
-The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
+$\textbf{Proof}$. The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## Here Comes the Elliptic Curve of the Centered Icosahedral Numbers
 
@@ -312,7 +312,7 @@ $$
 
 > $\textbf{Proposition}$. $1$ is the only number that is simultaneously a centered icosahedral number $\bar{I}(w)$ and a perfect square $S_4(v)$.
 
-The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
+$\textbf{Proof}$. The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## Anomalous Cases
 
@@ -380,7 +380,7 @@ That's **six points** in total, that is, three figurate numbers satisfying the s
 
 > $\textbf{Proposition}$. The only numbers that are simultaneously centered tetrahedral numbers $\bar{S}_3^3(w)$ and perfect squares $S_4(v)$ are $1$, $121$, and $3025$.
 
-The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
+$\textbf{Proof}$. The proof rests on Siegel's theorem, on the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and on the exhaustive list of $E'(\mathbb{Z})$ in LMFDB; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## Pi Radians in the Elliptic Curve of the Centered Octahedral Numbers
 
