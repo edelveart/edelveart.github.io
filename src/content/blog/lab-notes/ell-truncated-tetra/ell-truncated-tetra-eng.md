@@ -29,8 +29,9 @@ from figuratenum import FigurateNum
 
 truncated_tetrahedral = FigurateNum().truncated_tetrahedral()
 print([next(truncated_tetrahedral) for _ in range(200)])
-# [1, 16, 68, 180, 375, 676, 1106, 1688, 2445, 3400, 4576, 5996,
-# 7683, 9660, 11950, 14576, 17561, 20928, 24700, ... ]
+# [1, 16, 68, 180, 375, 676, 1106, 1688, 2445, 3400,
+# 4576, 5996, 7683, 9660, 11950, 14576, 17561, 20928,
+# 24700, 28900, 33551, 38676, 44298, 50440, 57125, ...]
 ```
 Alright, the affine transformation $T$ (don't confuse it with the truncation) used to build a clone of $E_{TS_3^3}$ in Weierstraß form has fairly large entries. I worked it out over some time, verified it with code, and it's defined by the homogeneous coordinate matrix
 

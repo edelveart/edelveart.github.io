@@ -30,8 +30,9 @@ from figuratenum import FigurateNum
 
 truncated_tetrahedral = FigurateNum().truncated_tetrahedral()
 print([next(truncated_tetrahedral) for _ in range(200)])
-# [1, 16, 68, 180, 375, 676, 1106, 1688, 2445, 3400, 4576, 5996,
-# 7683, 9660, 11950, 14576, 17561, 20928, 24700, ... ]
+# [1, 16, 68, 180, 375, 676, 1106, 1688, 2445, 3400,
+# 4576, 5996, 7683, 9660, 11950, 14576, 17561, 20928,
+# 24700, 28900, 33551, 38676, 44298, 50440, 57125, ...]
 ```
 Bien, la transformación afín $T$ (no la confundas con lo truncado) para crearle un clon en la forma de Weierstraß a $E_{TS_3^3}$ es algo grande en sus entradas, la saqué con algo de tiempo, la verifiqué con código y se define mediante la matriz de coordenadas homogéneas
 
