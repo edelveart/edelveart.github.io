@@ -238,7 +238,8 @@ Since we already have the points listed, I square the $y$-coordinate, and we now
 > $\textbf{Proposition}$. The only numbers that are simultaneously truncated tetrahedral numbers $TS_3^3(w)$ and perfect squares $S_4(v)$ are $1$, $16$, $676$, and $28900$.
 >
 
-$\textbf{Proof}$. The proof follows from Siegel's theorem, from the fact that $T$'s integer coefficients are enough to carry every integral point of $E$ into an integral point of $E'$, and from the exhaustive, certified list of $E'(\mathbb{Z})$ that SageMath computes via `integral_points`; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
+$\textbf{Proof}$. First, by Siegel's theorem, both sets of integral points, $E_{TS_3^3}(\mathbb{Z})$ and  $E'_{TS_3^3}(\mathbb{Z})$, are finite.
+The proof then follows from the fact that $T$ has integer coefficients, which are enough to carry every integral point of $E$ into an integral point of $E'$, and from the exhaustive, certified list of $E'(\mathbb{Z})$ that SageMath computes via `integral_points`; filtering that list by the congruence condition above and applying $T^{-1}$ recovers $E(\mathbb{Z})$ exactly. $\square$
 
 ## Diophantine Boarding Pass
 
