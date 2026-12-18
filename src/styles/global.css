@@ -41,7 +41,7 @@ aside {
 
 body {
   font-family: var(--font-dm-sans);
-  font-feature-settings:  "ss03" 1, "ss07" 1;
+  font-feature-settings:  "ss02" 0, "ss03" 0, "ss07" 1;
 }
 
 code {
