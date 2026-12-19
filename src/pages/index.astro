@@ -8,7 +8,7 @@ import CardBlog from "@components/CardBlog.astro";
 import { getCollection } from "astro:content";
 import createSlug from "../lib/createSlug";
 import { metadataLinks } from "@ts-config-path/config";
-import { BADGE_COLORS, SPACING_SECTIONS } from "@styles/utilsCSS";
+import { BADGE_COLORS, BASE_BORDER_IMG, SPACING_SECTIONS } from "@styles/utilsCSS";
 import TitlePage from "@components/TitlePage.astro";
 
 // const posts = (await getCollection("blog")).sort(
@@ -21,11 +21,25 @@ const posts = (await getCollection("blog"))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 const last_posts = posts.slice(0, 4);
+import { Image } from "astro:assets";
+import EllCurves from "../../public/svg-ggb/ellc-mod-form-hero.svg";
 ---
 
 <BaseLayout title="Edgar Delgado Vega · Creative Math Systems">
   <section>
     <!-- <h2 class={LABEL_HEAD_INDEX}>Creative Math Systems Developer</h2> -->
+
+    <!-- <div class="mb-8">
+      <Image
+        src={EllCurves}
+        alt="Picture of modular forms library on Sonic Pi"
+        class=`w-full invert hue-rotate-180`
+        loading="eager"
+        priority
+        format="webp"
+      />
+    </div> -->
+
     <TitlePage size="text-4xl" mb="mb-2">
       Edgar Delgado
     </TitlePage>
