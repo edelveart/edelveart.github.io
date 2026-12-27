@@ -1,5 +1,4 @@
-export const transitionMenu =
-  "transition-[color,opacity] duration-150 ease-in-out";
+export const transitionMenu = "transition-[color,opacity] duration-150 ease-in-out";
 
 export const sideMenuCss = {
   base: `
