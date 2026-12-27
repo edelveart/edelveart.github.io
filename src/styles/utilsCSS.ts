@@ -3,7 +3,7 @@ const rounded = "rounded-md";
 export const LABEL_HEAD_INDEX =
   "text-xs uppercase tracking-wider font-semibold text-primary/85 mb-1";
 
-export const SPACING_SECTIONS = "mb-6 sm:mb-10";
+export const SPACING_SECTIONS = "mb-6 sm:mb-8";
 
 export const fontTitlesWeights = "font-semibold";
 export const BLOG_WEIGHT_FONTS = {
