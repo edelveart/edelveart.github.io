@@ -105,16 +105,19 @@ const CARD_BUTTONS = {
     <h2 class={LABEL_HEAD_INDEX}>Documentation</h2>
     <TitlePage mb="mb-2">FigurateNum</TitlePage>
 
-    <div class={`flex flex-wrap gap-x-4 gap-y-2 ${SPACING_SECTIONS}`}>
+    <div class={`flex flex-wrap gap-x-2.5 sm:gap-x-2 gap-y-2 ${SPACING_SECTIONS}`}>
       {metadataLinks.map((link) => (
-        <a
-          class={BADGE_COLORS.socialLinks}
-          href={link.href}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {link.label}
-        </a>
+        <>
+          <a
+            class={BADGE_COLORS.socialLinks}
+            href={link.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {link.label}
+          </a>
+          <span class="last:hidden text-neutral-content">·</span>
+        </>
       ))}
     </div>
 
