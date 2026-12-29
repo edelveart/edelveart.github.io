@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "@layouts/es/BaseLayout.astro";
-
+import { Image } from "astro:assets";
+import EllCurves from "../../../public/svg-ggb/ellc-mod-form-hero.svg";
 import BiographyES from "@components/BiographyES.astro";
 import Experience from "@components/Experience.astro";
 import CardBlog from "@components/CardBlog.astro";
@@ -22,6 +23,16 @@ const last_posts = posts.slice(0, 4);
 <BaseLayout title="Edgar Delgado Vega · Creative Math Systems">
   <section>
     <!-- <h2 class={LABEL_HEAD_INDEX}>Sistemas matemáticos creativos</h2> -->
+    <div class="mb-8">
+      <Image
+        src={EllCurves}
+        alt="Picture of modular forms library on Sonic Pi"
+        class={`w-full invert hue-rotate-180`}
+        loading="eager"
+        priority
+        format="webp"
+      />
+    </div>
     <TitlePage size="text-4xl" mb="mb-1.5">
       Edgar Delgado
     </TitlePage>
