@@ -26,7 +26,7 @@ export const BORDER_OPACITY = `${BASE_BORDER} hover:border-primary/40 transition
 export const BASE_BORDER_IMG = `${rounded} shadow-md shadow-base-300/15`; // .astro
 export const PROSE_IMG_BORDER = `prose-img:rounded-md prose-img:shadow-md prose-img:shadow-base-300/15`; // blog
 
-export const secondaryBaseContent = "text-base-content/85";
+export const secondaryBaseContent = "text-base-content/80";
 // CARD CONTENT: BLOG + SOFTWARE
 export const CARD_OP = {
   title: "text-lg font-medium text-base-content",

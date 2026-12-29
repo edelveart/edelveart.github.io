@@ -16,11 +16,11 @@ const hasSubtitle = Astro.slots.has("subtitle");
 >
   <slot />
   <!-- {hasSubtitle && <span class="text-base-content/30 text-xl">·</span>} -->
-  {hasSubtitle && (
+  <!-- {hasSubtitle && (
     <div>
-      <span class="items-baseline text-sm font-medium text-accent/80">
+      <span class="items-baseline font-normal text-accent/80">
         <slot name="subtitle" />
       </span>
     </div>
-  )}
+  )} -->
 </Tag>

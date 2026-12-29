@@ -26,25 +26,25 @@ const last_posts = posts.slice(0, 4);
       Edgar Delgado
     </TitlePage>
 
-    <div class={`flex flex-wrap gap-x-4 sm:gap-x-3 gap-y-2 ${SPACING_SECTIONS}`}>
+    <div class={`flex flex-wrap gap-x-2.5 sm:gap-x-2 gap-y-2 ${SPACING_SECTIONS}`}>
       {metadataLinks.map((link) => (
-        <a
-          class={BADGE_COLORS.socialLinks}
-          href={link.href}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {link.label}
-        </a>
+        <>
+          <a
+            class={BADGE_COLORS.socialLinks}
+            href={link.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {link.label}
+          </a>
+          <span class="last:hidden text-neutral-content/60">·</span>
+        </>
       ))}
     </div>
 
     <BiographyES />
 
-    <TitlePage tag="h2">
-      Notas
-      <Fragment slot="subtitle">Recientes</Fragment>
-    </TitlePage>
+    <TitlePage tag="h2">Notas</TitlePage>
 
     <div class={SPACING_SECTIONS}>
       {last_posts.map((post) => (
