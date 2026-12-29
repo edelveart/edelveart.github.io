@@ -3,7 +3,9 @@ import SideBarMenu from "@components/SideBarMenu.astro";
 import PhotoProfile from "@components/img-components/PhotoProfile.astro";
 import LinkIconsGroup from "@components/LinkIconsGroup.astro";
 import { DRAWER_BREAKPOINTS, NAV_HEADER_CALC } from "@styles/utilsCSS";
-const borderRightSideBar = "border-r border-primary/8";
+const borderRightSideBar =
+  "after:absolute after:top-0 after:bottom-10 after:right-0 after:w-px after:border-primary/8 after:border-r";
+
 const { menuItems, mobile = false } = Astro.props;
 ---
 
@@ -11,23 +13,25 @@ const { menuItems, mobile = false } = Astro.props;
   <div class="drawer-side z-40">
     <label for="my-drawer" class="drawer-overlay" />
 
-    <aside class="w-72 min-h-full bg-base-100 flex flex-col px-2">
+    <aside class="w-68 min-h-full bg-base-100 flex flex-col px-2">
       <div class="w-fit mx-auto mt-15 mb-8 shrink-0">
         <PhotoProfile class="w-24 avatar" />
+        <div class="text-sm font-medium text-center text-neutral-content mt-4">
+          Edgar Delgado
+        </div>
       </div>
-
       <SideBarMenu menuItems={menuItems} />
 
-      <footer class="shrink-0 flex mt-auto mb-3.5 mx-auto">
+      <footer class="shrink-0 flex mt-auto mb-3.5 ml-0.5">
         <LinkIconsGroup />
       </footer>
     </aside>
   </div>
 ) : (
   <div
-    class={` ${DRAWER_BREAKPOINTS.sideBar} w-68 shrink-0 sticky ${NAV_HEADER_CALC.sideBarTop} h-[calc(100vh-4rem)] ${borderRightSideBar} `}
+    class={` ${DRAWER_BREAKPOINTS.sideBar}  shrink-0 sticky ${NAV_HEADER_CALC.sideBarTop} h-[calc(100vh-4rem)] ${borderRightSideBar} `}
   >
-    <aside class="h-full bg-base-100 flex flex-col">
+    <aside class="w-68 h-full bg-base-100 flex flex-col">
       <div class="w-fit mx-auto mt-15 mb-8 shrink-0">
         <PhotoProfile class="avatar w-24" />
       </div>
@@ -36,7 +40,7 @@ const { menuItems, mobile = false } = Astro.props;
         <SideBarMenu menuItems={menuItems} />
       </div>
 
-      <footer class="shrink-0 flex mt-7 mx-auto">
+      <footer class="shrink-0 flex mt-7 ml-4.5">
         <LinkIconsGroup />
       </footer>
     </aside>
