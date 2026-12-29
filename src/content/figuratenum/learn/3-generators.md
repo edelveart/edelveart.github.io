@@ -1,5 +1,5 @@
 ---
-title: "Working with Generators"
+title: "Lazy Generation"
 description: "Learn how FigurateNum generates sequence terms on demand."
 order: 3
 ---

@@ -3,7 +3,7 @@ const { menuItems } = Astro.props;
 import { isExactActive, isSectionActive } from "@ts-config-path/lib/routes";
 const current = Astro.url.pathname;
 import { menuClass, sideMenuCss } from "@styles/menuCSS";
-import DocsFigurateNum from "@components/DocsFigurateNum.astro";
+import DocsFigurateNumMenu from "@components/DocsFigurateNumMenu.astro";
 ---
 
 <div class="flex flex-col w-full mb-5">
@@ -29,6 +29,6 @@ import DocsFigurateNum from "@components/DocsFigurateNum.astro";
       );
     })}
 
-    <DocsFigurateNum />
+    <DocsFigurateNumMenu />
   </ul>
 </div>
