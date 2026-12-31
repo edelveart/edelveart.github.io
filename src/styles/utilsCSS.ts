@@ -62,7 +62,7 @@ export const BADGE_COLORS = {
   NO_LISTED: `${metaBase} text-neutral-content/85`,
   socialLinks: [
     "inline-flex items-center",
-    "text-sm font-[500]",
+    "text-sm font-[400]",
     `${secondaryBaseContent}`,
     "underline underline-offset-3 decoration-[1px] decoration-transparent",
     "transition-colors duration-200 ease-in-out",
