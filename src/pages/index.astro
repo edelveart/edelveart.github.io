@@ -11,7 +11,7 @@ import createSlug from "../lib/createSlug";
 import { metadataLinks } from "@ts-config-path/config";
 import { BADGE_COLORS, SPACING_SECTIONS } from "@styles/utilsCSS";
 import TitlePage from "@components/TitlePage.astro";
-
+import ContributionsMath from "@components/ContributionsMath.astro";
 // const posts = (await getCollection("blog")).sort(
 //   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 // );
@@ -59,6 +59,7 @@ const last_posts = posts.slice(0, 4);
     </div>
 
     <Biography />
+    <ContributionsMath />
 
     <TitlePage tag="h2"> Notes</TitlePage>
 
