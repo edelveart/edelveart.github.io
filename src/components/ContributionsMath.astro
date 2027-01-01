@@ -1,8 +1,8 @@
 ---
 import TitlePage from "@components/TitlePage.astro";
+import Math from "@components/Math.astro";
 import {
   BADGE_COLORS,
-  CARD_OP,
   GET_COLORS_METADATA,
   secondaryBaseContent,
   SPACING_SECTIONS,
@@ -13,12 +13,13 @@ interface Props {
 }
 
 type LinkItem = { label: string; url: string };
+type DescriptionPart = string | { tex: string };
 
 type Entry = {
   id?: string;
   title: string;
   url: string;
-  description?: string;
+  description?: string | DescriptionPart[];
   links?: LinkItem[];
 };
 
@@ -48,8 +49,16 @@ const contributions: Contribution[] = [
           {
             title: "Email thread",
             url: "https://groups.google.com/g/lmfdb-support/c/VXyNyWUNxdE",
-            description:
-              "I identified and reported a typo in the degree of the integer polynomial defining the local L-factor of an abelian variety over the rationals on the night of December 31, 2026. The correction was confirmed and implemented by Andrew Sutherland (MIT).",
+            description: [
+              "I identified and reported a typo in the degree of the local L-factor ",
+              { tex: String.raw`L_p(T)` },
+              " for an abelian variety ",
+              { tex: String.raw`A` },
+              " over ",
+              { tex: String.raw`\mathbb{Q}` },
+              " on the night of December 31, 2026. The correction was confirmed and implemented by Andrew Sutherland (MIT).",
+            ],
+
             links: [
               {
                 label: "Local L-factors at good primes (reviewed)",
@@ -147,11 +156,21 @@ const contributions: Contribution[] = [
                   entry.description ? (
                     <li class="py-0">
                       <div class="flex flex-col items-baseline gap-x-1.5 gap-y-0.5">
-                        <p class={`text-sm mb-3 mt-0 pt-0`}>{entry.description}</p>
+                        <p class="text-sm mb-3 mt-0 pt-0">
+                          {Array.isArray(entry.description)
+                            ? entry.description.map((part) =>
+                                typeof part === "string" ? (
+                                  part
+                                ) : (
+                                  <Math tex={part.tex} />
+                                ),
+                              )
+                            : entry.description}
+                        </p>
                         <a
                           href={entry.url}
                           {...externalAttrs}
-                          class={`${BADGE_COLORS.socialLinks} text-primary  py-x`}
+                          class={`${BADGE_COLORS.socialLinks} text-primary py-x`}
                         >
                           {entry.title} >
                         </a>
@@ -161,7 +180,7 @@ const contributions: Contribution[] = [
                             <a
                               href={link.url}
                               {...externalAttrs}
-                              class={`${BADGE_COLORS.socialLinks} text-primary  py-x`}
+                              class={`${BADGE_COLORS.socialLinks} text-primary py-x`}
                             >
                               {link.label} >
                             </a>
@@ -170,7 +189,7 @@ const contributions: Contribution[] = [
                       </div>
                     </li>
                   ) : (
-                    <li class={`flex flex-wrap items-baseline gap-x-1.5 gap-y-0.5`}>
+                    <li class="flex flex-wrap items-baseline gap-x-1.5 gap-y-0.5">
                       <a
                         href={entry.url}
                         {...externalAttrs}
