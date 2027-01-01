@@ -1,0 +1,200 @@
+---
+import TitlePage from "@components/TitlePage.astro";
+import {
+  BADGE_COLORS,
+  CARD_OP,
+  GET_COLORS_METADATA,
+  secondaryBaseContent,
+  SPACING_SECTIONS,
+} from "@styles/utilsCSS";
+
+interface Props {
+  title?: string;
+}
+
+type LinkItem = { label: string; url: string };
+
+type Entry = {
+  id?: string;
+  title: string;
+  url: string;
+  description?: string;
+  links?: LinkItem[];
+};
+
+type Contribution = {
+  project: string;
+  fullName: string;
+  groups: {
+    title?: string;
+    entries: Entry[];
+  }[];
+};
+
+const { title = "Contributions" } = Astro.props;
+
+const externalAttrs = {
+  target: "_blank",
+  rel: "noopener noreferrer",
+} as const;
+
+const contributions: Contribution[] = [
+  {
+    project: "LMFDB",
+    fullName: "The L-functions and Modular Forms Database",
+    groups: [
+      {
+        entries: [
+          {
+            title: "Email thread",
+            url: "https://groups.google.com/g/lmfdb-support/c/VXyNyWUNxdE",
+            description:
+              "Identified and reported a mathematical typo concerning the degree of the integer polynomial defining the local L-factor of an abelian variety over the rationals on the night of December 31, 2026. The correction was confirmed and implemented by Andrew Sutherland (MIT).",
+            links: [
+              {
+                label: "Local L-factors at good primes (reviewed)",
+                url: "https://www.lmfdb.org/knowledge/show/g2c.good_lfactors",
+              },
+              {
+                label: "Andrew Sutherland",
+                url: "https://math.mit.edu/~drew",
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    project: "OEIS",
+    fullName: "The On-Line Encyclopedia of Integer Sequences",
+    groups: [
+      {
+        title: "New Sequences",
+        entries: [
+          {
+            id: "A402225",
+            title: "Generalized polyoctahedral numbers",
+            url: "https://oeis.org/A402225",
+          },
+          {
+            id: "A401313",
+            title: "Generalized hyperdodecahedral numbers",
+            url: "https://oeis.org/A401313",
+          },
+          {
+            id: "A400481",
+            title: "Generalized hypericosahedral numbers",
+            url: "https://oeis.org/A400481",
+          },
+        ],
+      },
+      {
+        title: "Formulas and Comments",
+        entries: [
+          {
+            id: "A056108",
+            title: "Fourth spoke of a hexagonal spiral",
+            url: "https://oeis.org/A056108",
+          },
+          {
+            id: "A056106",
+            title: "Second spoke of a hexagonal spiral",
+            url: "https://oeis.org/A056106",
+          },
+          {
+            id: "A054602",
+            title: "Cubic polynomial involving Euler's phi",
+            url: "https://oeis.org/A054602",
+          },
+          {
+            id: "A254527",
+            title: "Points on a sphere with both poles on a grid",
+            url: "https://oeis.org/A254527",
+          },
+          {
+            id: "A241038",
+            title: "Hexagon holes in a triflake-like fractal",
+            url: "https://oeis.org/A241038",
+          },
+        ],
+      },
+    ],
+  },
+];
+---
+
+<section class={SPACING_SECTIONS}>
+  <TitlePage tag="h2">{title}</TitlePage>
+
+  <div class="space-y-8">
+    {contributions.map(({ project, fullName, groups }) => (
+      <div class="space-y-4">
+        <h3 class="flex flex-wrap items-baseline gap-x-2 pb-1 border-b border-base-content/10">
+          <span class="text-base font-semibold tracking-tight">{project}</span>
+          <span class="text-sm font-normal text-base-content/65">{fullName}</span>
+        </h3>
+
+        <div class="space-y-5">
+          {groups.map(({ title: groupTitle, entries }) => (
+            <div class="space-y-2">
+              {groupTitle && (
+                <h4 class={GET_COLORS_METADATA("NO_LISTED")}>{groupTitle}</h4>
+              )}
+
+              <ul class="space-y-0.5 text-sm">
+                {entries.map((entry) =>
+                  entry.description ? (
+                    <li class="py-0">
+                      <div class="flex flex-col items-baseline gap-x-1.5 gap-y-0.5">
+                        <p class="text-sm text-neutral-content mb-3 mt-0 pt-0">
+                          {entry.description}
+                        </p>
+                        <a
+                          href={entry.url}
+                          {...externalAttrs}
+                          class={BADGE_COLORS.socialLinks}
+                        >
+                          {entry.title} >
+                        </a>
+
+                        {entry.links?.map((link) => (
+                          <span class="inline-flex items-baseline gap-x-1.5">
+                            <a
+                              href={link.url}
+                              {...externalAttrs}
+                              class={BADGE_COLORS.socialLinks}
+                            >
+                              {link.label} >
+                            </a>
+                          </span>
+                        ))}
+                      </div>
+                    </li>
+                  ) : (
+                    <li class={`flex flex-wrap items-baseline gap-x-1.5 gap-y-0.5`}>
+                      <a
+                        href={entry.url}
+                        {...externalAttrs}
+                        class={BADGE_COLORS.socialLinks}
+                      >
+                        {entry.id && (
+                          <span
+                            class={`text-xs tabular-nums ${secondaryBaseContent} font-mono`}
+                          >
+                            {entry.id}
+                          </span>
+                        )}
+                        <span class="ml-2">{entry.title} > </span>
+                      </a>
+                    </li>
+                  ),
+                )}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
