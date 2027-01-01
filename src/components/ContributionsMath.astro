@@ -151,7 +151,7 @@ const contributions: Contribution[] = [
                         <a
                           href={entry.url}
                           {...externalAttrs}
-                          class={`${BADGE_COLORS.socialLinks} text-primary`}
+                          class={`${BADGE_COLORS.socialLinks} text-primary  py-x`}
                         >
                           {entry.title} >
                         </a>
@@ -161,7 +161,7 @@ const contributions: Contribution[] = [
                             <a
                               href={link.url}
                               {...externalAttrs}
-                              class={`${BADGE_COLORS.socialLinks} text-primary`}
+                              class={`${BADGE_COLORS.socialLinks} text-primary  py-x`}
                             >
                               {link.label} >
                             </a>
@@ -183,7 +183,7 @@ const contributions: Contribution[] = [
                             {entry.id}
                           </span>
                         )}
-                        <span class="ml-2">{entry.title} > </span>
+                        <span class="ml-2 line-clamp-1 py-x">{entry.title} > </span>
                       </a>
                     </li>
                   ),
