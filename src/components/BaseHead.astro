@@ -13,15 +13,35 @@ export interface Props {
 const {
   title,
   description,
-  image = "./LinkedInProfile.webp",
+  image = "/LinkedInProfile.webp",
   ogType = "website",
 } = Astro.props;
+
+const rawPath = Astro.url.pathname;
+const isEnglishHome = rawPath === "/";
+const isSpanishHome = rawPath === "/es" || rawPath === "/es/";
+const isHome = isEnglishHome || isSpanishHome;
+
+const homeUrl = isSpanishHome
+  ? "https://edelveart.github.io/es/"
+  : "https://edelveart.github.io/";
+
+const language = isSpanishHome ? "es" : "en";
+const siteName = "Edgar Delgado Vega";
 ---
 
 <!-- Global Metadata -->
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<link rel="icon" href="/favicon.ico" />
+
+<!-- Favicons -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+
 <meta name="generator" content={Astro.generator} />
 <meta
   name="keywords"
@@ -55,3 +75,17 @@ const {
   name="google-site-verification"
   content="mgJX7a2Q5nYszlKHpzALMIdPdpM0zLHHuuCRT-2Bf9I"
 />
+
+<!-- Structured Data for Site Name in Google -->
+{isHome && (
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: siteName,
+      url: homeUrl,
+      inLanguage: language,
+    })}
+  />
+)}
